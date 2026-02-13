@@ -1,0 +1,21 @@
+name,drug_class,vina_score,lit_vina_score,score_diff,n_hbonds,n_hydrophobic,contacts_S1,contacts_S2,ligand_efficiency,MW,rank
+α-Ketoamide 13b,Peptidomimetic,-7.9,-7.9,0.0,4,2,True,True,0.193,571.8,1
+Lopinavir,HIV PI,-7.84,-7.8,-0.04,4,2,True,True,0.16,672.9,2
+Elbasvir,HCV NS5A inh,-7.59,-7.4,-0.19,2,1,True,True,0.1,1046.3,3
+Glecaprevir,HCV PI,-7.54,-7.5,-0.04,4,3,True,True,0.118,838.9,4
+Nirmatrelvir,COVID PI,-7.53,-8.2,0.67,3,3,True,True,0.301,360.3,5
+Tipranavir,HIV PI,-7.4,-7.0,-0.4,4,2,True,True,0.142,745.8,6
+Remdesivir,Antiviral,-7.24,-7.5,0.26,4,2,False,False,0.177,587.6,7
+GC376,Protease inh,-7.21,-7.6,0.39,5,1,True,True,0.232,431.5,8
+Atazanavir,HIV PI,-7.11,-7.4,0.29,3,2,True,False,0.145,677.8,9
+Telaprevir,HCV PI,-7.1,-7.1,0.0,4,2,True,False,0.137,721.9,10
+Ritonavir,HIV PI,-7.09,-7.6,0.51,5,2,False,True,0.203,517.7,11
+Darunavir,HIV PI,-7.01,-7.3,0.29,3,2,True,False,0.19,512.7,12
+Ledipasvir,HCV NS5A inh,-6.99,-7.3,0.31,5,2,False,True,0.125,765.9,13
+Nelfinavir,HIV PI,-6.79,-7.2,0.41,3,3,False,False,0.206,468.7,14
+Cobicistat,CYP3A inh,-6.79,-7.0,0.21,2,2,True,False,0.166,589.8,15
+Amprenavir,HIV PI,-6.78,-6.8,0.02,2,1,False,False,0.188,511.7,16
+Baricitinib,JAK inh,-6.76,-7.1,0.34,3,3,True,True,0.26,375.5,17
+Velpatasvir,HCV NS5A inh,-6.74,-7.2,0.46,2,2,True,True,0.157,608.7,18
+Indinavir,HIV PI,-6.69,-7.1,0.41,5,2,False,True,0.159,574.8,19
+Simeprevir,HCV PI,-6.64,-7.2,0.56,4,2,False,False,0.151,617.7,20

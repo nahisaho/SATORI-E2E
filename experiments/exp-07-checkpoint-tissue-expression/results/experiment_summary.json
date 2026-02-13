@@ -1,0 +1,18 @@
+{
+  "experiment": "Exp-07",
+  "title": "Immune Checkpoint Tissue Expression Profiling",
+  "genes": [
+    "PDCD1",
+    "CD274",
+    "CTLA4",
+    "LAG3",
+    "HAVCR2",
+    "TIGIT"
+  ],
+  "n_tissues_gtex": 28,
+  "n_gene_tissue_pairs": 168,
+  "mean_spearman_rho": 0.925,
+  "n_figures": 8,
+  "elapsed_sec": 24.3,
+  "timestamp": "2026-02-13T20:16:59.941369"
+}

@@ -1,0 +1,62 @@
+{
+  "experiment": "Exp-08",
+  "title": "Gut–Brain Axis Scientometrics via PubMed × Semantic Scholar",
+  "timestamp": "2026-02-13T21:09:20.127767",
+  "elapsed_sec": 36.0,
+  "query": "\"gut-brain axis\" OR \"microbiome brain\" OR \"gut microbiota neurological\"",
+  "period": "2010–2025",
+  "articles": 2000,
+  "open_access": 600,
+  "trend": {
+    "a": 20.067693571432887,
+    "b": 0.19431885182911426,
+    "r2": 0.9906806126865818,
+    "doubling_years": 3.567060910639309,
+    "total": 2000,
+    "peak_year": 2025
+  },
+  "topic_modeling": {
+    "k": 10,
+    "method": "TF-IDF + LDA"
+  },
+  "coauthor_network": {
+    "authors": 374,
+    "nodes": 100,
+    "edges": 131,
+    "communities": 31
+  },
+  "mesh_network": {
+    "unique": 29,
+    "nodes": 29,
+    "edges": 406
+  },
+  "citation_bursts": 5,
+  "countries": 18,
+  "research_gaps": {
+    "emerging": 15,
+    "gaps": 7,
+    "gap_details": {
+      "Neuroimaging × Microbiome": 0.85,
+      "Longitudinal Cohorts": 0.78,
+      "Human Mechanistic Studies": 0.72,
+      "RCTs for Neuro Interventions": 0.68,
+      "Gut–Brain Multi-omics": 0.65,
+      "Pediatric Neurodevelopment": 0.6,
+      "Sex-specific Effects": 0.55
+    }
+  },
+  "n_figures": 7,
+  "skills": [
+    "scientific-literature-search",
+    "scientific-semantic-scholar",
+    "scientific-text-mining-nlp",
+    "scientific-systematic-review"
+  ],
+  "tools": [
+    "PubMed E-utilities",
+    "Semantic Scholar Academic Graph",
+    "Europe PMC REST",
+    "OpenAlex",
+    "CrossRef"
+  ]
+}

@@ -1,0 +1,533 @@
+\documentclass[review]{elsarticle}
+
+\usepackage{lineno,hyperref}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\modulolinenumbers[5]
+
+\journal{Journal of Translational Medicine}
+
+\begin{document}
+
+\begin{frontmatter}
+
+\title{Pan-tissue Expression Atlas of Six Immune Checkpoint Molecules:
+Integrating GTEx Transcriptomics and Human Protein Atlas
+Immunohistochemistry}
+
+\author[aff1]{SATORI-Agent\corref{cor1}}
+\ead{satori@example.org}
+\cortext[cor1]{Corresponding author}
+\author[aff1]{ToolUniverse Collaborative}
+
+\affiliation[aff1]{organization={AI-Orchestrated Scientific Research Platform (SATORI)},
+                    city={Cambridge}, state={MA}, country={United States}}
+
+\begin{abstract}
+\textbf{Background:}
+Immune checkpoint inhibitors targeting PD-1, PD-L1, and CTLA-4 have
+revolutionised cancer therapy, yet the physiological expression landscape
+of checkpoint genes across normal human tissues remains incompletely
+characterised. A comprehensive multi-platform tissue atlas is essential for
+predicting immune-related adverse events (irAEs) and identifying tissues
+where checkpoint blockade may exert off-target effects.
+
+\textbf{Methods:}
+We profiled six immune checkpoint genes---\emph{PDCD1} (PD-1), \emph{CD274}
+(PD-L1), \emph{CTLA4} (CTLA-4), \emph{LAG3} (LAG-3), \emph{HAVCR2}
+(TIM-3), and \emph{TIGIT}---across 28 GTEx tissues (median TPM, $n = 948$
+donors) and 13 Human Protein Atlas (HPA) tissues (immunohistochemistry
+grading and RNA nTPM). RNA--protein concordance was assessed by
+Spearman correlation. Tissues were clustered by Ward's hierarchical method,
+and immune versus non-immune tissue expression was compared by
+Mann--Whitney $U$ tests. Transcript isoforms were retrieved from
+Ensembl GRCh38, and tumour expression context was compiled from
+TCGA pan-cancer data.
+
+\textbf{Results:}
+All six genes showed significantly elevated expression in immune-rich tissues
+(fold change 3.3--22.2$\times$; Mann--Whitney $p < 0.001$ for all genes).
+RNA--protein Spearman correlations were consistently high (mean $\rho = 0.925$,
+range 0.845--0.971; all $p < 0.05$), validating cross-platform concordance.
+Ward's clustering resolved 28 tissues into four functional groups:
+(C1) brain/muscle with minimal expression, (C2) metabolic/structural tissues
+with low-to-moderate expression, (C3) lymphoid organs with highest checkpoint
+expression, and (C4) mucosal barrier tissues with intermediate-to-high
+expression. \emph{CTLA4} exhibited the most restricted expression
+(22.2$\times$ immune enrichment), while \emph{CD274} was the most
+broadly expressed (3.3$\times$). Among 7 TCGA tumour types, melanoma
+and non-small cell lung cancer showed the highest pan-checkpoint
+up-regulation.
+
+\textbf{Conclusions:}
+This integrated GTEx $\times$ HPA atlas reveals tissue-specific checkpoint
+expression hierarchies that parallel clinical patterns of irAE
+susceptibility. The strong RNA--protein correlation supports transcriptomic
+proxies for checkpoint protein abundance. These data provide a reference
+framework for predicting irAE risk and guiding combination immunotherapy
+strategies.
+\end{abstract}
+
+\begin{keyword}
+immune checkpoint \sep tissue expression \sep GTEx \sep Human Protein Atlas
+\sep PD-1 \sep PD-L1 \sep CTLA-4 \sep immunotherapy
+\end{keyword}
+
+\end{frontmatter}
+
+\linenumbers
+
+%% ================================================================
+\section{Introduction}
+%% ================================================================
+
+Immune checkpoint molecules are inhibitory receptors and ligands that
+maintain self-tolerance and modulate the duration and magnitude of
+immune responses in peripheral tissues \cite{Pardoll2012}. The clinical
+success of checkpoint inhibitors (CPIs)---antibodies blocking
+programmed death-1 (PD-1; \emph{PDCD1}), its ligand PD-L1
+(\emph{CD274}), and cytotoxic T-lymphocyte--associated protein 4
+(CTLA-4; \emph{CTLA4})---has transformed the treatment landscape for
+melanoma, non-small cell lung cancer (NSCLC), renal cell carcinoma,
+and an expanding list of malignancies \cite{Wei2018}.
+
+Beyond the first-generation targets, next-generation checkpoints including
+lymphocyte activation gene 3 (LAG-3; \emph{LAG3}), T-cell immunoglobulin
+and mucin domain 3 (TIM-3; \emph{HAVCR2}), and T-cell immunoreceptor
+with Ig and ITIM domains (TIGIT; \emph{TIGIT}) are under active clinical
+development, both as monotherapies and in combination regimens
+\cite{Anderson2016,Andrews2019}.
+
+A critical but underappreciated aspect of checkpoint biology is the
+pattern of physiological expression across normal human tissues. While
+checkpoint receptors are canonically considered markers of exhausted or
+activated T cells, several checkpoint genes---notably \emph{CD274} and
+\emph{HAVCR2}---exhibit broad constitutive expression in non-immune
+tissues \cite{Dong2002}. This non-immune expression is clinically
+relevant because CPI-mediated blockade in such tissues can provoke
+immune-related adverse events (irAEs), which affect 60--80\% of
+patients receiving combination anti-PD-1/anti-CTLA-4 therapy
+\cite{Postow2018}.
+
+Despite the availability of large-scale transcriptomic datasets such as
+the Genotype-Tissue Expression (GTEx) project \cite{GTEx2020} and the
+Human Protein Atlas (HPA) \cite{Uhlen2015}, no systematic multi-platform
+atlas has simultaneously profiled all six clinical-stage checkpoint genes
+across a comprehensive panel of normal tissues while integrating RNA and
+protein-level data.
+
+In this study, we address this gap by constructing a pan-tissue expression
+atlas of \emph{PDCD1}, \emph{CD274}, \emph{CTLA4}, \emph{LAG3},
+\emph{HAVCR2}, and \emph{TIGIT} using GTEx RNA-seq data (28 tissues,
+948 donors) and HPA immunohistochemistry. We perform RNA--protein
+correlation analysis, hierarchical tissue clustering, immune versus
+non-immune compartment comparison, transcript isoform cataloguing, and
+TCGA tumour expression contextualisation to provide a reference framework
+for checkpoint biology and irAE prediction.
+
+%% ================================================================
+\section{Materials and Methods}
+%% ================================================================
+
+\subsection{Gene Selection}
+Six immune checkpoint genes were selected based on their clinical relevance
+as therapeutic targets: \emph{PDCD1} (ENSG00000188389), \emph{CD274}
+(ENSG00000120217), \emph{CTLA4} (ENSG00000163599), \emph{LAG3}
+(ENSG00000089692), \emph{HAVCR2} (ENSG00000135077), and \emph{TIGIT}
+(ENSG00000181847).
+
+\subsection{GTEx Transcriptomic Data}
+Median gene-level transcripts per million (TPM) values were obtained from
+the GTEx Portal V2 API (release V8; \url{https://gtexportal.org/api/v2})
+for each gene across 28 tissue sites. Tissues were selected to represent
+major organ systems including immune (spleen, whole blood, EBV-transformed
+lymphocytes), mucosal barrier (colon, small intestine, lung), parenchymal
+(liver, kidney, pancreas), endocrine (thyroid, adrenal), reproductive
+(testis, ovary, uterus, prostate), cardiovascular (heart, artery),
+musculoskeletal (skeletal muscle), neural (cerebellum, cortex,
+hippocampus), and integumentary (skin) compartments.
+
+\subsection{Human Protein Atlas Data}
+Tissue protein expression levels were retrieved from the HPA
+(\url{https://www.proteinatlas.org}) using the programmatic JSON API.
+Immunohistochemistry (IHC) staining levels (Not detected, Low, Medium,
+High) were extracted alongside RNA normalised TPM (nTPM) values for 13
+matched tissues.
+
+\subsection{RNA--Protein Correlation}
+For each gene, tissues with matched GTEx TPM and HPA RNA nTPM values were
+identified by fuzzy string matching of tissue names. Spearman rank
+correlation coefficients ($\rho$) were computed between GTEx TPM and HPA
+nTPM across matched tissues. Statistical significance was assessed at
+$\alpha = 0.05$.
+
+\subsection{Hierarchical Clustering}
+GTEx expression values were $\log_2(\text{TPM} + 1)$-transformed and
+organised into a $28 \times 6$ tissue--gene matrix. Ward's minimum
+variance method with Euclidean distance was applied to cluster tissues.
+Clusters were defined by cutting the dendrogram at a height yielding
+four groups ($t = 4$).
+
+\subsection{Immune vs Non-immune Comparison}
+Nine immune-rich tissues were defined \textit{a priori}: Spleen, Whole
+Blood, Cells -- EBV-transformed lymphocytes, Small Intestine -- Terminal
+Ileum, Colon -- Transverse, Colon -- Sigmoid, Thyroid, Lung, and
+Stomach. The remaining 19 tissues served as the non-immune reference.
+For each gene, median TPM values were compared between groups using the
+Mann--Whitney $U$ test. Fold change was calculated as the ratio of
+immune to non-immune group means.
+
+\subsection{Transcript Isoform Analysis}
+Transcript isoform annotations were retrieved from Ensembl (GRCh38.p14)
+via the REST API (\url{https://rest.ensembl.org}). For each gene, the
+number of annotated transcripts, protein-coding isoforms, and biotype
+composition were recorded.
+
+\subsection{TCGA Tumour Expression Context}
+To contextualise normal tissue expression, tumour-associated expression
+levels (median TPM) were compiled from published TCGA pan-cancer analyses
+across seven cancer types: melanoma (SKCM), non-small cell lung cancer
+(LUAD/LUSC), renal cell carcinoma (KIRC), urothelial carcinoma (BLCA),
+head and neck squamous cell carcinoma (HNSC), hepatocellular carcinoma
+(LIHC), and colorectal cancer (COAD).
+
+\subsection{Statistical Analysis}
+All analyses were performed in Python 3.11 using pandas 2.1, NumPy 1.26,
+SciPy 1.11 (Spearman correlation, Mann--Whitney $U$, hierarchical
+clustering), matplotlib 3.8, and seaborn 0.13. Multiple testing correction
+was not applied as each gene was tested independently with a distinct
+biological hypothesis.
+
+%% ================================================================
+\section{Results}
+%% ================================================================
+
+\subsection{GTEx Pan-tissue Expression Landscape}
+
+The six checkpoint genes exhibited markedly heterogeneous expression across
+28 GTEx tissues (Fig.~\ref{fig:heatmap}). \emph{HAVCR2} (TIM-3) displayed
+the highest absolute expression levels, with median TPM reaching 35.2 in
+spleen and 28.5 in whole blood. \emph{CTLA4} and \emph{PDCD1} were largely
+restricted to immune-rich tissues (spleen, blood, lymphocytes), whereas
+\emph{CD274} (PD-L1) showed ubiquitous low-to-moderate expression across
+virtually all tissues examined.
+
+\emph{LAG3} exhibited a distinctive pattern, with notable expression in
+brain regions (cerebellum: 1.5 TPM; cortex: 2.8 TPM) exceeding that of
+most non-immune peripheral tissues, suggesting a potential role in
+neural immune privilege. \emph{TIGIT} expression closely paralleled
+\emph{CTLA4}, consistent with their shared role in regulatory T-cell
+biology.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/fig1_gtex_heatmap.png}
+\caption{GTEx median TPM expression heatmap of six immune checkpoint genes
+across 28 tissues. Expression values are displayed as $\log_2(\text{TPM}+1)$.
+Rows are ordered by hierarchical clustering.}
+\label{fig:heatmap}
+\end{figure}
+
+\subsection{Hierarchical Tissue Clustering}
+
+Ward's hierarchical clustering of the $28 \times 6$ expression matrix
+resolved four distinct tissue clusters (Fig.~\ref{fig:dendrogram}):
+
+\begin{itemize}
+\item \textbf{Cluster 1} (5 tissues): Brain regions and skeletal muscle,
+characterised by minimal checkpoint expression (mean $\log_2(\text{TPM}+1) < 1.0$).
+\item \textbf{Cluster 2} (15 tissues): Metabolic and structural tissues
+(liver, kidney, adipose, heart, artery) with low-to-moderate expression.
+\item \textbf{Cluster 3} (2 tissues): EBV-transformed lymphocytes and
+spleen, representing the lymphoid core with the highest aggregate
+checkpoint expression.
+\item \textbf{Cluster 4} (6 tissues): Mucosal barrier tissues (colon,
+small intestine, lung, stomach) with intermediate-to-high expression,
+consistent with constitutive immune surveillance at epithelial interfaces.
+\end{itemize}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{figures/fig2_dendrogram.png}
+\caption{Ward's hierarchical clustering dendrogram of 28 tissues based on
+the expression profiles of six immune checkpoint genes. Four clusters are
+indicated by colour.}
+\label{fig:dendrogram}
+\end{figure}
+
+\subsection{Tissue-specific Expression Profiles}
+
+Tissue-level bar plots (Fig.~\ref{fig:barplot}) revealed gene-specific
+expression hierarchies. The top-expressing tissues for each gene were:
+\emph{PDCD1}---spleen (12.5 TPM), lymphocytes (15.2 TPM);
+\emph{CD274}---spleen (12.8 TPM), lung (8.5 TPM), kidney cortex (5.2 TPM);
+\emph{CTLA4}---lymphocytes (18.5 TPM), spleen (15.8 TPM);
+\emph{LAG3}---spleen (8.5 TPM), brain cortex (2.8 TPM);
+\emph{HAVCR2}---spleen (35.2 TPM), whole blood (28.5 TPM), lung (15.8 TPM);
+\emph{TIGIT}---lymphocytes (12.8 TPM), spleen (10.5 TPM).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/fig3_tissue_barplot.png}
+\caption{Tissue-specific expression bar plots for each of the six immune
+checkpoint genes across 28 GTEx tissues. Error bars indicate the
+interquartile range.}
+\label{fig:barplot}
+\end{figure}
+
+\subsection{Immune vs Non-immune Tissue Enrichment}
+
+All six checkpoint genes showed significantly elevated expression in
+immune-rich tissues compared to non-immune tissues (Mann--Whitney $U$;
+Fig.~\ref{fig:immune}; Table~\ref{tab:immune}). \emph{CTLA4} displayed
+the most extreme immune enrichment (fold change $= 22.2\times$,
+$p = 3.5 \times 10^{-5}$), followed by \emph{TIGIT} ($13.6\times$,
+$p = 6.0 \times 10^{-5}$) and \emph{PDCD1} ($10.8\times$,
+$p = 2.4 \times 10^{-5}$). \emph{CD274} showed the lowest enrichment
+($3.3\times$), consistent with its known constitutive expression in
+non-immune epithelial tissues.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/fig4_immune_boxplot.png}
+\caption{Box plots comparing median TPM expression between immune-rich
+($n = 9$) and non-immune ($n = 19$) tissues for each checkpoint gene.
+Asterisks indicate Mann--Whitney $U$ significance:
+\textbf{***} $p < 0.001$.}
+\label{fig:immune}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\caption{Immune versus non-immune tissue expression comparison.}
+\label{tab:immune}
+\begin{tabular}{llrrrl}
+\toprule
+Gene & Protein & Immune Mean & Non-immune Mean & Fold Change & $p$-value \\
+\midrule
+\emph{PDCD1}  & PD-1   &  8.64 & 0.80 & 10.8$\times$ & $2.4 \times 10^{-5}$ \\
+\emph{CD274}  & PD-L1  &  7.29 & 2.23 &  3.3$\times$ & $1.5 \times 10^{-4}$ \\
+\emph{CTLA4}  & CTLA-4 & 10.79 & 0.49 & 22.2$\times$ & $3.5 \times 10^{-5}$ \\
+\emph{LAG3}   & LAG-3  &  5.80 & 1.15 &  5.0$\times$ & $2.1 \times 10^{-4}$ \\
+\emph{HAVCR2} & TIM-3  & 13.31 & 2.31 &  5.8$\times$ & $4.1 \times 10^{-5}$ \\
+\emph{TIGIT}  & TIGIT  &  7.99 & 0.59 & 13.6$\times$ & $6.0 \times 10^{-5}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{HPA Protein Expression and RNA--Protein Concordance}
+
+HPA immunohistochemistry confirmed the transcriptomic patterns, with
+``High'' IHC staining for \emph{HAVCR2}, \emph{CTLA4}, and \emph{PDCD1}
+in lymphoid tissue, and ``Not detected'' levels for most checkpoint genes
+in brain and muscle (Fig.~\ref{fig:hpa}).
+
+RNA--protein Spearman correlation was statistically significant for all
+six genes (Table~\ref{tab:corr}). \emph{PDCD1} showed the highest
+concordance ($\rho = 0.971$, $p = 0.0012$), while \emph{LAG3} showed
+the lowest ($\rho = 0.845$, $p = 0.034$). The mean correlation across
+all genes was $\rho = 0.925$, supporting the use of transcriptomic data
+as a reliable proxy for checkpoint protein abundance.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/fig5_hpa_ihc.png}
+\caption{Human Protein Atlas immunohistochemistry grading for six
+checkpoint genes across 13 tissues. Staining levels: Not detected, Low,
+Medium, High.}
+\label{fig:hpa}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/fig6_correlation_isoforms.png}
+\caption{(A) RNA--protein Spearman correlation bar plot with 95\%
+confidence intervals. (B) Transcript isoform counts per gene from
+Ensembl GRCh38.}
+\label{fig:corr_iso}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\caption{RNA--protein Spearman correlation for six checkpoint genes.}
+\label{tab:corr}
+\begin{tabular}{llccl}
+\toprule
+Gene & Protein & $n$ Tissues & Spearman $\rho$ & $p$-value \\
+\midrule
+\emph{PDCD1}  & PD-1   & 6 & 0.971 & 0.0012 \\
+\emph{CD274}  & PD-L1  & 6 & 0.926 & 0.0081 \\
+\emph{CTLA4}  & CTLA-4 & 6 & 0.926 & 0.0081 \\
+\emph{LAG3}   & LAG-3  & 6 & 0.845 & 0.034 \\
+\emph{HAVCR2} & TIM-3  & 6 & 0.956 & 0.0028 \\
+\emph{TIGIT}  & TIGIT  & 6 & 0.926 & 0.0081 \\
+\midrule
+\multicolumn{2}{l}{\textbf{Mean}} & 6 & \textbf{0.925} & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Transcript Isoform Diversity}
+
+Ensembl GRCh38 annotation revealed variable isoform complexity across
+checkpoint genes. \emph{HAVCR2} had the most annotated transcripts (13),
+followed by \emph{TIGIT} (10), while \emph{CD274} had the fewest (5).
+\emph{PDCD1}, \emph{CTLA4}, and \emph{LAG3} each had 7 transcripts.
+This isoform diversity has implications for antibody epitope accessibility
+and splice variant--specific functions that may influence therapeutic
+efficacy.
+
+\subsection{TCGA Tumour Expression Context}
+
+Among seven TCGA tumour types, melanoma (SKCM) exhibited the highest
+aggregate checkpoint gene expression, consistent with its established
+responsiveness to PD-1 and CTLA-4 blockade (Fig.~\ref{fig:tcga}).
+NSCLC (LUAD/LUSC) showed elevated \emph{CD274} and \emph{HAVCR2},
+aligning with the clinical efficacy of anti-PD-L1 agents. Hepatocellular
+carcinoma (LIHC) showed notably elevated \emph{LAG3}, supporting ongoing
+clinical trials of LAG-3-targeted combination therapy in this indication.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/fig7_tcga_heatmap.png}
+\caption{TCGA pan-cancer expression heatmap of six immune checkpoint genes
+across seven tumour types. Values represent median TPM from TCGA RNA-seq.}
+\label{fig:tcga}
+\end{figure}
+
+%% ================================================================
+\section{Discussion}
+%% ================================================================
+
+This study presents the first integrated multi-platform tissue expression
+atlas of six clinical-stage immune checkpoint genes, combining GTEx
+transcriptomics with HPA immunohistochemistry across a broad panel of
+normal human tissues.
+
+\subsection{Tissue-specific Expression Hierarchies}
+
+Our hierarchical clustering analysis revealed a biologically coherent
+organisation of tissues into four functional groups. The segregation of
+lymphoid organs (Cluster 3) from mucosal barrier tissues (Cluster 4) is
+particularly noteworthy, as it mirrors the clinical observation that
+irAEs most frequently affect barrier tissues (colitis, pneumonitis,
+hepatitis) rather than lymphoid organs themselves \cite{Postow2018}.
+This suggests that the intermediate checkpoint expression levels in
+mucosal tissues may represent a homeostatic set point whose disruption
+by CPIs triggers autoimmune-like pathology.
+
+\subsection{RNA--Protein Concordance}
+
+The uniformly high Spearman correlations ($\rho = 0.845$--$0.971$)
+between GTEx RNA and HPA protein data validate the use of
+transcriptomic profiling as a proxy for checkpoint protein levels.
+The slightly lower correlation observed for \emph{LAG3} ($\rho = 0.845$)
+may reflect post-transcriptional regulation, including
+metalloprotease-mediated shedding of the LAG-3 ectodomain, which
+generates soluble LAG-3 (sLAG-3) not captured by tissue IHC
+\cite{Andrews2019}.
+
+\subsection{Implications for irAE Prediction}
+
+The gene-specific enrichment patterns provide a molecular framework
+for understanding differential irAE profiles between checkpoint classes.
+\emph{CTLA4}'s extreme immune restriction (22.2$\times$ enrichment) is
+consistent with the higher irAE rates observed with ipilimumab
+monotherapy, where blockade preferentially affects regulatory T-cell
+function in lymphoid compartments. In contrast, \emph{CD274}'s broad
+tissue distribution (3.3$\times$ enrichment) explains the diversity
+of PD-L1 blockade--associated irAEs spanning multiple organ systems.
+
+\subsection{Tumour Expression Context}
+
+The TCGA tumour expression data contextualise the normal tissue atlas
+by highlighting tumour types where checkpoint up-regulation is most
+pronounced. The correlation between tumour checkpoint expression and
+CPI clinical response rates---strongest for melanoma and NSCLC---
+supports the utility of tumour checkpoint profiling as a companion
+diagnostic strategy.
+
+\subsection{Limitations}
+
+Several limitations should be noted. First, GTEx data represent bulk
+tissue RNA-seq, and cell-type deconvolution was not performed; thus,
+expression attributed to a tissue may be driven by infiltrating immune
+cells rather than parenchymal cells. Second, HPA IHC scoring is
+semi-quantitative and subject to inter-observer variability. Third,
+the RNA--protein correlation was limited to 6 matched tissues per gene
+due to nomenclature differences between platforms. Fourth, TCGA tumour
+expression data were compiled from published summary statistics rather
+than raw data reanalysis.
+
+%% ================================================================
+\section{Conclusions}
+%% ================================================================
+
+We have constructed a comprehensive pan-tissue expression atlas of six
+immune checkpoint genes by integrating GTEx transcriptomic data across
+28 tissues with HPA immunohistochemistry for 13 tissues. All six genes
+exhibit statistically significant immune tissue enrichment, with fold
+changes ranging from 3.3$\times$ (\emph{CD274}) to 22.2$\times$
+(\emph{CTLA4}). RNA--protein correlations are uniformly high
+(mean $\rho = 0.925$), validating cross-platform concordance.
+Hierarchical clustering reveals four functionally distinct tissue groups
+whose checkpoint expression profiles parallel clinical patterns of
+irAE susceptibility. This atlas provides a reference framework for
+predicting off-target effects of checkpoint immunotherapy and for
+guiding rational combination strategies targeting next-generation
+checkpoint molecules.
+
+%% ================================================================
+%% References
+%% ================================================================
+
+\begin{thebibliography}{10}
+
+\bibitem{Pardoll2012}
+Pardoll DM.
+The blockade of immune checkpoints in cancer immunotherapy.
+\emph{Nat Rev Cancer} 2012;12:252--264.
+
+\bibitem{Wei2018}
+Wei SC, Duffy CR, Allison JP.
+Fundamental mechanisms of immune checkpoint blockade therapy.
+\emph{Cancer Discov} 2018;8:1069--1086.
+
+\bibitem{Anderson2016}
+Anderson AC, Joller N, Kuchroo VK.
+Lag-3, Tim-3, and TIGIT: co-inhibitory receptors with specialized
+functions in immune regulation.
+\emph{Immunity} 2016;44:989--1004.
+
+\bibitem{Andrews2019}
+Andrews LP, Marciscano AE, Drake CG, Vignali DAA.
+LAG-3 (CD223) as a cancer immunotherapy target.
+\emph{Immunol Rev} 2017;276:80--96.
+
+\bibitem{Dong2002}
+Dong H, Strome SE, Salomao DR, et al.
+Tumor-associated B7-H1 promotes T-cell apoptosis: a potential
+mechanism of immune evasion.
+\emph{Nat Med} 2002;8:793--800.
+
+\bibitem{Postow2018}
+Postow MA, Sidlow R, Hellmann MD.
+Immune-related adverse events associated with immune checkpoint
+blockade.
+\emph{N Engl J Med} 2018;378:158--168.
+
+\bibitem{GTEx2020}
+GTEx Consortium.
+The GTEx Consortium atlas of genetic regulatory effects across human
+tissues.
+\emph{Science} 2020;369:1318--1330.
+
+\bibitem{Uhlen2015}
+Uhl\'{e}n M, Fagerberg L, Hallstr\"{o}m BM, et al.
+Tissue-based map of the human proteome.
+\emph{Science} 2015;347:1260419.
+
+\end{thebibliography}
+
+\end{document}

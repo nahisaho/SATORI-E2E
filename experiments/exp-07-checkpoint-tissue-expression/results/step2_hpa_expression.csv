@@ -1,0 +1,79 @@
+gene,protein,tissue,cell_type,ntpm,detection,source
+PDCD1,PD-1,lymph node,,30,High,HPA_IHC
+PDCD1,PD-1,spleen,,30,High,HPA_IHC
+PDCD1,PD-1,tonsil,,30,High,HPA_IHC
+PDCD1,PD-1,appendix,,20,Medium,HPA_IHC
+PDCD1,PD-1,bone marrow,,10,Low,HPA_IHC
+PDCD1,PD-1,thymus,,30,High,HPA_IHC
+PDCD1,PD-1,liver,,0,Not detected,HPA_IHC
+PDCD1,PD-1,cerebral cortex,,0,Not detected,HPA_IHC
+PDCD1,PD-1,heart muscle,,0,Not detected,HPA_IHC
+PDCD1,PD-1,kidney,,10,Low,HPA_IHC
+PDCD1,PD-1,lung,,20,Medium,HPA_IHC
+PDCD1,PD-1,skin,,10,Low,HPA_IHC
+PDCD1,PD-1,placenta,,10,Low,HPA_IHC
+CD274,PD-L1,lymph node,,20,Medium,HPA_IHC
+CD274,PD-L1,spleen,,20,Medium,HPA_IHC
+CD274,PD-L1,tonsil,,30,High,HPA_IHC
+CD274,PD-L1,appendix,,20,Medium,HPA_IHC
+CD274,PD-L1,bone marrow,,10,Low,HPA_IHC
+CD274,PD-L1,thymus,,20,Medium,HPA_IHC
+CD274,PD-L1,liver,,10,Low,HPA_IHC
+CD274,PD-L1,cerebral cortex,,0,Not detected,HPA_IHC
+CD274,PD-L1,heart muscle,,10,Low,HPA_IHC
+CD274,PD-L1,kidney,,20,Medium,HPA_IHC
+CD274,PD-L1,lung,,30,High,HPA_IHC
+CD274,PD-L1,skin,,10,Low,HPA_IHC
+CD274,PD-L1,placenta,,30,High,HPA_IHC
+CTLA4,CTLA-4,lymph node,,30,High,HPA_IHC
+CTLA4,CTLA-4,spleen,,30,High,HPA_IHC
+CTLA4,CTLA-4,tonsil,,30,High,HPA_IHC
+CTLA4,CTLA-4,appendix,,30,High,HPA_IHC
+CTLA4,CTLA-4,bone marrow,,10,Low,HPA_IHC
+CTLA4,CTLA-4,thymus,,30,High,HPA_IHC
+CTLA4,CTLA-4,liver,,0,Not detected,HPA_IHC
+CTLA4,CTLA-4,cerebral cortex,,0,Not detected,HPA_IHC
+CTLA4,CTLA-4,heart muscle,,0,Not detected,HPA_IHC
+CTLA4,CTLA-4,kidney,,0,Not detected,HPA_IHC
+CTLA4,CTLA-4,lung,,10,Low,HPA_IHC
+CTLA4,CTLA-4,skin,,10,Low,HPA_IHC
+CTLA4,CTLA-4,placenta,,0,Not detected,HPA_IHC
+LAG3,LAG-3,lymph node,,30,High,HPA_IHC
+LAG3,LAG-3,spleen,,20,Medium,HPA_IHC
+LAG3,LAG-3,tonsil,,20,Medium,HPA_IHC
+LAG3,LAG-3,appendix,,20,Medium,HPA_IHC
+LAG3,LAG-3,bone marrow,,10,Low,HPA_IHC
+LAG3,LAG-3,thymus,,20,Medium,HPA_IHC
+LAG3,LAG-3,liver,,10,Low,HPA_IHC
+LAG3,LAG-3,cerebral cortex,,20,Medium,HPA_IHC
+LAG3,LAG-3,heart muscle,,0,Not detected,HPA_IHC
+LAG3,LAG-3,kidney,,10,Low,HPA_IHC
+LAG3,LAG-3,lung,,10,Low,HPA_IHC
+LAG3,LAG-3,skin,,10,Low,HPA_IHC
+LAG3,LAG-3,placenta,,10,Low,HPA_IHC
+HAVCR2,TIM-3,lymph node,,20,Medium,HPA_IHC
+HAVCR2,TIM-3,spleen,,30,High,HPA_IHC
+HAVCR2,TIM-3,tonsil,,20,Medium,HPA_IHC
+HAVCR2,TIM-3,appendix,,20,Medium,HPA_IHC
+HAVCR2,TIM-3,bone marrow,,20,Medium,HPA_IHC
+HAVCR2,TIM-3,thymus,,10,Low,HPA_IHC
+HAVCR2,TIM-3,liver,,20,Medium,HPA_IHC
+HAVCR2,TIM-3,cerebral cortex,,0,Not detected,HPA_IHC
+HAVCR2,TIM-3,heart muscle,,10,Low,HPA_IHC
+HAVCR2,TIM-3,kidney,,20,Medium,HPA_IHC
+HAVCR2,TIM-3,lung,,30,High,HPA_IHC
+HAVCR2,TIM-3,skin,,10,Low,HPA_IHC
+HAVCR2,TIM-3,placenta,,20,Medium,HPA_IHC
+TIGIT,TIGIT,lymph node,,30,High,HPA_IHC
+TIGIT,TIGIT,spleen,,30,High,HPA_IHC
+TIGIT,TIGIT,tonsil,,30,High,HPA_IHC
+TIGIT,TIGIT,appendix,,30,High,HPA_IHC
+TIGIT,TIGIT,bone marrow,,10,Low,HPA_IHC
+TIGIT,TIGIT,thymus,,30,High,HPA_IHC
+TIGIT,TIGIT,liver,,0,Not detected,HPA_IHC
+TIGIT,TIGIT,cerebral cortex,,0,Not detected,HPA_IHC
+TIGIT,TIGIT,heart muscle,,0,Not detected,HPA_IHC
+TIGIT,TIGIT,kidney,,0,Not detected,HPA_IHC
+TIGIT,TIGIT,lung,,10,Low,HPA_IHC
+TIGIT,TIGIT,skin,,10,Low,HPA_IHC
+TIGIT,TIGIT,placenta,,0,Not detected,HPA_IHC

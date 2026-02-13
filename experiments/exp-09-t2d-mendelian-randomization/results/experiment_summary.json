@@ -1,0 +1,45 @@
+{
+  "experiment": "Exp-09",
+  "title": "GWAS \u00d7 Mendelian Randomization \u2014 T2D Causal Inference",
+  "date": "2026-02-14T05:58:48.733662",
+  "elapsed_seconds": 3.1,
+  "t2d_snps": 200,
+  "exposures": [
+    "BMI",
+    "LDL-C",
+    "HDL-C",
+    "TG",
+    "SBP",
+    "CRP"
+  ],
+  "n_exposures": 6,
+  "total_ivs": 412,
+  "mr_methods": [
+    "IVW",
+    "MR-Egger",
+    "Weighted Median",
+    "MR-PRESSO"
+  ],
+  "figures": [
+    "fig1_volcano_plot.png",
+    "fig2_forest_plot.png",
+    "fig3_scatter_plots.png",
+    "fig4_leave_one_out.png",
+    "fig5_funnel_plots.png",
+    "fig6_gene_network.png"
+  ],
+  "significant_exposures": [
+    "BMI",
+    "LDL-C",
+    "HDL-C",
+    "TG",
+    "SBP",
+    "CRP"
+  ],
+  "tools_used": [
+    "gwas_get_associations_for_trait",
+    "OpenTargets_get_asso_targ_by_dise_efoI",
+    "ensembl_get_variation",
+    "gnomad_search_variants"
+  ]
+}

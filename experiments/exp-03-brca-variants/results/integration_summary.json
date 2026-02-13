@@ -1,0 +1,26 @@
+{
+  "total_variants": 3220,
+  "by_gene": {
+    "BRCA2": 1675,
+    "BRCA1": 1545
+  },
+  "by_classification": {
+    "VUS": 2305,
+    "Conflicting": 623,
+    "Likely benign": 243,
+    "Benign": 25,
+    "Likely pathogenic": 10,
+    "Other": 9,
+    "Pathogenic": 5
+  },
+  "vus_total": 2305,
+  "vus_reclassification": {
+    "VUS (unchanged)": 2124,
+    "Likely benign": 181
+  },
+  "integrated_score_stats": {
+    "mean": 0.4428,
+    "std": 0.0983,
+    "median": 0.4417
+  }
+}

@@ -1,0 +1,29 @@
+tissue_name,CD274,CTLA4,HAVCR2,LAG3,PDCD1,TIGIT
+Adipose - Subcutaneous,2.8,0.3,4.5,0.8,0.5,0.5
+Adrenal Gland,2.2,0.2,2.5,0.5,0.6,0.3
+Brain - Cerebellum,0.3,0.05,0.5,1.5,0.2,0.1
+Brain - Cortex,0.5,0.1,0.8,2.8,0.3,0.2
+Brain - Hippocampus,0.6,0.1,0.8,3.2,0.4,0.2
+Breast - Mammary Tissue,2.2,0.5,2.8,0.8,0.8,0.5
+Cells - EBV-transformed lymphocytes,15.2,35.8,22.5,18.2,32.5,28.5
+Colon - Sigmoid,5.2,5.8,7.8,2.8,3.8,3.8
+Colon - Transverse,5.8,6.5,8.5,3.2,4.2,4.5
+Esophagus - Mucosa,3.8,1.5,3.2,1.2,1.8,1.2
+Heart - Left Ventricle,1.8,0.1,1.2,0.5,0.2,0.1
+Kidney - Cortex,4.5,0.8,3.8,1.2,1.2,0.8
+Liver,2.5,0.5,5.2,1.5,0.8,1.2
+Lung,12.8,2.5,18.5,2.2,3.2,2.8
+Muscle - Skeletal,0.8,0.05,0.5,0.2,0.1,0.05
+Nerve - Tibial,0.8,0.05,0.5,0.3,0.2,0.1
+Ovary,3.5,0.8,3.2,1.5,1.2,1.2
+Pancreas,1.5,0.3,1.8,0.5,0.4,0.3
+Prostate,2.5,0.4,2.2,0.6,0.9,0.4
+Skin - Sun Exposed (Lower leg),3.2,1.2,2.5,1.8,1.5,1.5
+Small Intestine - Terminal Ileum,6.2,12.8,12.5,5.8,8.5,8.2
+Spleen,8.2,22.5,25.8,12.5,18.5,15.2
+Stomach,4.5,2.2,5.8,2.5,2.8,2.5
+Testis,2.8,0.3,1.5,0.8,1.5,0.5
+Thyroid,2.2,0.8,3.2,1.2,1.5,0.6
+Uterus,3.2,0.8,3.5,1.0,1.1,0.8
+Vagina,2.8,1.2,2.8,1.2,1.5,1.2
+Whole Blood,5.5,8.2,15.2,3.8,2.8,5.8

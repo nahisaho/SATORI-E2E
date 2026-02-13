@@ -1,0 +1,2 @@
+uniprot_id,protein_name,gene,organism,polyprotein_length,mpro_start,mpro_end,mpro_length,mpro_sequence,active_site_count,total_features
+P0DTD1,Replicase polyprotein 1ab,rep,Severe acute respiratory syndrome coronavirus 2,7096,3264,3569,306,SGFRKMAFPSGKVEGCMVQV…,20,891

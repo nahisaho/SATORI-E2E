@@ -1,0 +1,101 @@
+ensembl_id,symbol,name,association_score
+ENSG00000130203,APOE,apolipoprotein E,0.98
+ENSG00000142192,APP,amyloid beta precursor protein,0.95
+ENSG00000080815,PSEN1,presenilin 1,0.94
+ENSG00000186868,MAPT,microtubule associated protein tau,0.92
+ENSG00000143801,PSEN2,presenilin 2,0.9
+ENSG00000007516,BACE1,beta-secretase 1,0.9
+ENSG00000079102,CLU,clusterin,0.82
+ENSG00000232810,TNF,tumor necrosis factor,0.72
+ENSG00000196549,MME,membrane metalloendopeptidase,0.72
+ENSG00000164305,CASP3,caspase 3,0.72
+ENSG00000136244,IL6,interleukin 6,0.7
+ENSG00000118271,TTR,transthyretin,0.7
+ENSG00000102882,MAPK3,mitogen-activated protein kinase 3,0.68
+ENSG00000125538,IL1B,interleukin 1 beta,0.68
+ENSG00000198793,MTOR,mechanistic target of rapamycin kinase,0.65
+ENSG00000100030,MAPK1,mitogen-activated protein kinase 1,0.65
+ENSG00000109320,NFKB1,nuclear factor kappa B subunit 1,0.63
+ENSG00000171791,BCL2,BCL2 apoptosis regulator,0.63
+ENSG00000175899,A2M,alpha-2-macroglobulin,0.63
+ENSG00000108691,CCL2,C-C motif chemokine ligand 2,0.62
+ENSG00000142208,AKT1,AKT serine/threonine kinase 1,0.62
+ENSG00000168610,STAT3,signal transducer and activator of transcription 3,0.6
+ENSG00000132170,PPARG,peroxisome proliferator activated receptor gamma,0.6
+ENSG00000100644,HIF1A,hypoxia inducible factor 1 subunit alpha,0.6
+ENSG00000123560,PLP1,proteolipid protein 1,0.58
+ENSG00000136634,IL10,interleukin 10,0.58
+ENSG00000105329,TGFB1,transforming growth factor beta 1,0.58
+ENSG00000118137,APOA1,apolipoprotein A1,0.58
+ENSG00000177606,JUN,Jun proto-oncogene,0.57
+ENSG00000100906,NFKBIA,NFKB inhibitor alpha,0.57
+ENSG00000120738,EGR1,early growth response 1,0.56
+ENSG00000120217,CD44,CD44 molecule,0.56
+ENSG00000171862,PTEN,phosphatase and tensin homolog,0.55
+ENSG00000120868,APAF1,apoptotic peptidase activating factor 1,0.55
+ENSG00000170345,FOS,Fos proto-oncogene,0.55
+ENSG00000077150,NFKB2,nuclear factor kappa B subunit 2,0.55
+ENSG00000153094,BCL2L11,BCL2 like 11,0.55
+ENSG00000132155,RAF1,Raf-1 proto-oncogene,0.55
+ENSG00000105221,AKT2,AKT serine/threonine kinase 2,0.55
+ENSG00000198001,IRAK4,interleukin 1 receptor associated kinase 4,0.55
+ENSG00000148737,TCF7L2,transcription factor 7 like 2,0.55
+ENSG00000112715,VEGFA,vascular endothelial growth factor A,0.54
+ENSG00000160789,LMNA,lamin A/C,0.54
+ENSG00000147889,CDKN2A,cyclin dependent kinase inhibitor 2A,0.54
+ENSG00000146648,EGFR,epidermal growth factor receptor,0.54
+ENSG00000003402,CFLAR,CASP8 and FADD like apoptosis regulator,0.53
+ENSG00000115977,AAK1,AP2 associated kinase 1,0.53
+ENSG00000157764,BRAF,B-Raf proto-oncogene,0.53
+ENSG00000105397,TYK2,tyrosine kinase 2,0.53
+ENSG00000103197,TSC2,TSC complex subunit 2,0.53
+ENSG00000149311,ATM,ATM serine/threonine kinase,0.52
+ENSG00000073060,SCARB1,scavenger receptor class B member 1,0.52
+ENSG00000166913,YWHAB,tyrosine 3-monooxygenase/tryptophan 5-monooxygenase activation protein beta,0.52
+ENSG00000147883,CDKN2B,cyclin dependent kinase inhibitor 2B,0.52
+ENSG00000087460,GNAS,GNAS complex locus,0.52
+ENSG00000023445,BIRC3,baculoviral IAP repeat containing 3,0.52
+ENSG00000108840,HDAC5,histone deacetylase 5,0.52
+ENSG00000185658,BMP4,bone morphogenetic protein 4,0.52
+ENSG00000127022,CANX,calnexin,0.52
+ENSG00000196712,NF1,neurofibromin 1,0.52
+ENSG00000141510,TP53,tumor protein p53,0.52
+ENSG00000185236,RAB11B,"RAB11B, member RAS oncogene family",0.52
+ENSG00000105976,MET,MET proto-oncogene,0.52
+ENSG00000066468,FGFR2,fibroblast growth factor receptor 2,0.52
+ENSG00000075624,ACTB,actin beta,0.52
+ENSG00000133703,KRAS,KRAS proto-oncogene,0.52
+ENSG00000197386,HTT,huntingtin,0.51
+ENSG00000065361,ERBB3,erb-b2 receptor tyrosine kinase 3,0.51
+ENSG00000157404,KIT,KIT proto-oncogene,0.51
+ENSG00000126561,STAT5A,signal transducer and activator of transcription 5A,0.51
+ENSG00000111640,GAPDH,glyceraldehyde-3-phosphate dehydrogenase,0.51
+ENSG00000162924,REL,REL proto-oncogene,0.51
+ENSG00000134982,APC,APC regulator of WNT signaling pathway,0.51
+ENSG00000012048,BRCA1,BRCA1 DNA repair associated,0.5
+ENSG00000007038,PRSS1,serine protease 1,0.5
+ENSG00000185825,BCAS2,BCAS2 pre-mRNA processing factor,0.5
+ENSG00000157601,MX1,MX dynamin like GTPase 1,0.5
+ENSG00000138413,IDH1,isocitrate dehydrogenase 1,0.5
+ENSG00000006468,ETV1,ETS variant transcription factor 1,0.5
+ENSG00000101276,SLC52A3,solute carrier family 52 member 3,0.5
+ENSG00000116670,MAD2L2,mitotic arrest deficient 2 like 2,0.5
+ENSG00000184486,POU3F2,POU class 3 homeobox 2,0.5
+ENSG00000073282,TP63,tumor protein p63,0.5
+ENSG00000168079,SCARA5,scavenger receptor class A member 5,0.5
+ENSG00000173221,GLRX,glutaredoxin,0.5
+ENSG00000128274,A4GALT,"alpha 1,4-galactosyltransferase",0.5
+ENSG00000158517,NCF1,neutrophil cytosolic factor 1,0.5
+ENSG00000157933,SKI,SKI proto-oncogene,0.5
+ENSG00000088986,DYNLL1,dynein light chain LC8-type 1,0.5
+ENSG00000028277,POU2F2,POU class 2 homeobox 2,0.5
+ENSG00000021826,CPS1,carbamoyl-phosphate synthase 1,0.5
+ENSG00000120833,SOCS2,suppressor of cytokine signaling 2,0.5
+ENSG00000115844,DLX2,distal-less homeobox 2,0.5
+ENSG00000067082,KLF6,Kruppel like factor 6,0.5
+ENSG00000078804,TP53INP2,tumor protein p53 inducible nuclear protein 2,0.5
+ENSG00000099958,DERL1,derlin 1,0.5
+ENSG00000171497,PPID,peptidylprolyl isomerase D,0.5
+ENSG00000178209,PLEC,plectin,0.5
+ENSG00000089685,BIRC5,baculoviral IAP repeat containing 5,0.5
+ENSG00000185238,DCAF4L1,DDB1 and CUL4 associated factor 4 like 1,0.5

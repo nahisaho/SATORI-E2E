@@ -1,0 +1,4 @@
+id,composition,A_site,B_site,X_site,r_A,r_B,r_X,mass_A,mass_B,mass_X,EN_B,EN_X,tolerance_factor,octahedral_factor,bandgap_eV,formation_energy_eV,lead_free,halide_type,stable_t,stable_mu,stable,ideal_bandgap,PC1,PC2,Δt_from_ideal,score
+4,MASnI3,MA,Sn,I,2.17,1.1,2.2,32.07,118.71,126.9,1.96,2.66,0.9364,0.5,1.306,-1.1599,True,pure,True,True,True,True,0.116794345869813,-2.433896091227952,0.03639999999999999,0.8819729664702102
+22,CsSnI3,Cs,Sn,I,1.88,1.1,2.2,132.91,118.71,126.9,1.96,2.66,0.8742,0.5,1.286,-1.1305,True,pure,True,True,True,True,0.4351302803326641,-2.6996894297948524,0.025800000000000045,0.8750887777565034
+31,RbSnI3,Rb,Sn,I,1.72,1.1,2.2,85.47,118.71,126.9,1.96,2.66,0.84,0.5,1.277,-1.106,True,pure,True,True,True,True,0.6103620095770453,-2.8460834146040197,0.06000000000000005,0.8400678774845006

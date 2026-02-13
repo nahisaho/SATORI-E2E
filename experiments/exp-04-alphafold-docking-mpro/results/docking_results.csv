@@ -1,0 +1,51 @@
+name,drug_class,vina_score,lit_vina_score,score_diff,n_hbonds,n_hydrophobic,contacts_S1,contacts_S2,ligand_efficiency,MW,rank
+α-Ketoamide 13b,Peptidomimetic,-7.9,-7.9,0.0,4,2,True,True,0.193,571.8,1
+Lopinavir,HIV PI,-7.84,-7.8,-0.04,4,2,True,True,0.16,672.9,2
+Elbasvir,HCV NS5A inh,-7.59,-7.4,-0.19,2,1,True,True,0.1,1046.3,3
+Glecaprevir,HCV PI,-7.54,-7.5,-0.04,4,3,True,True,0.118,838.9,4
+Nirmatrelvir,COVID PI,-7.53,-8.2,0.67,3,3,True,True,0.301,360.3,5
+Tipranavir,HIV PI,-7.4,-7.0,-0.4,4,2,True,True,0.142,745.8,6
+Remdesivir,Antiviral,-7.24,-7.5,0.26,4,2,False,False,0.177,587.6,7
+GC376,Protease inh,-7.21,-7.6,0.39,5,1,True,True,0.232,431.5,8
+Atazanavir,HIV PI,-7.11,-7.4,0.29,3,2,True,False,0.145,677.8,9
+Telaprevir,HCV PI,-7.1,-7.1,0.0,4,2,True,False,0.137,721.9,10
+Ritonavir,HIV PI,-7.09,-7.6,0.51,5,2,False,True,0.203,517.7,11
+Darunavir,HIV PI,-7.01,-7.3,0.29,3,2,True,False,0.19,512.7,12
+Ledipasvir,HCV NS5A inh,-6.99,-7.3,0.31,5,2,False,True,0.125,765.9,13
+Nelfinavir,HIV PI,-6.79,-7.2,0.41,3,3,False,False,0.206,468.7,14
+Cobicistat,CYP3A inh,-6.79,-7.0,0.21,2,2,True,False,0.166,589.8,15
+Amprenavir,HIV PI,-6.78,-6.8,0.02,2,1,False,False,0.188,511.7,16
+Baricitinib,JAK inh,-6.76,-7.1,0.34,3,3,True,True,0.26,375.5,17
+Velpatasvir,HCV NS5A inh,-6.74,-7.2,0.46,2,2,True,True,0.157,608.7,18
+Indinavir,HIV PI,-6.69,-7.1,0.41,5,2,False,True,0.159,574.8,19
+Simeprevir,HCV PI,-6.64,-7.2,0.56,4,2,False,False,0.151,617.7,20
+Boceprevir,HCV PI,-6.6,-7.0,0.4,4,2,True,False,0.194,478.6,21
+Ivermectin,Antiparasitic,-6.58,-6.4,-0.18,3,2,True,True,0.091,1023.3,22
+Danoprevir,HCV PI,-6.47,-6.9,0.43,2,2,True,True,0.166,568.7,23
+Chloroquine,Antimalarial,-6.44,-6.8,0.36,3,1,True,False,0.293,319.9,24
+Crizotinib,ALK inh,-6.4,-6.9,0.5,3,2,True,False,0.221,415.9,25
+Mefloquine,Antimalarial,-6.4,-6.5,0.1,4,3,False,False,0.246,378.3,26
+Tofacitinib,JAK inh,-6.39,-6.5,0.11,3,2,True,False,0.291,297.3,27
+Tideglusib,GSK3 inh,-6.31,-6.6,0.29,2,1,True,True,0.274,319.4,28
+Hydroxychloroquine,Antimalarial,-6.3,-6.7,0.4,4,1,False,True,0.274,335.9,29
+Sorafenib,Kinase inh,-6.29,-6.7,0.41,5,2,True,False,0.197,463.8,30
+Imatinib,Kinase inh,-6.27,-6.8,0.53,5,2,False,True,0.169,493.6,31
+Saquinavir,HIV PI,-6.16,-6.9,0.74,3,2,True,True,0.15,556.8,32
+Leupeptin,Protease inh,-6.16,-6.4,0.24,4,3,True,False,0.205,417.6,33
+Ebselen,Anti-inflammatory,-6.15,-6.2,0.05,3,2,False,False,0.384,274.2,34
+Calpain Inhibitor II,Calpain inh,-6.0,-6.1,0.1,2,2,False,False,0.207,396.5,35
+Ebastine,Antihistamine,-5.98,-5.9,-0.08,5,1,True,False,0.176,455.6,36
+Ruxolitinib,JAK inh,-5.97,-6.3,0.33,3,2,True,True,0.249,316.4,37
+Niclosamide,Anthelmintic,-5.94,-6.3,0.36,4,2,True,True,0.297,292.7,38
+Masitinib,Kinase inh,-5.87,-6.6,0.73,3,1,True,False,0.147,536.6,39
+Dexamethasone,Steroid,-5.75,-6.0,0.25,2,1,True,True,0.205,392.5,40
+Shikonin,Natural product,-5.55,-5.7,0.15,2,1,True,False,0.292,258.3,41
+Azelastine,Antihistamine,-5.46,-5.5,0.04,1,2,True,False,0.202,374.9,42
+Molnupiravir,Antiviral,-5.44,-5.8,0.36,3,1,False,True,0.237,329.3,43
+Luteolin,Flavonoid,-5.29,-5.8,0.51,2,2,True,True,0.252,286.2,44
+Quercetin,Flavonoid,-5.26,-5.9,0.64,2,2,True,False,0.239,302.2,45
+Disulfiram,Anti-alcohol,-5.24,-5.3,0.06,3,2,True,True,0.327,296.6,46
+Carmofur,Antineoplastic,-5.2,-5.6,0.4,2,0,True,True,0.306,239.3,47
+Favipiravir,Antiviral,-5.0,-5.2,0.2,3,2,True,True,0.555,129.1,48
+Oseltamivir,Neuraminidase inh,-4.73,-5.4,0.67,1,1,True,False,0.215,312.4,49
+PX-12,Thioredoxin inh,-4.54,-4.8,0.26,4,1,True,False,0.454,195.4,50

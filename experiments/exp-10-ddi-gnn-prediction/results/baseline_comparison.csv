@@ -1,0 +1,4 @@
+model,auroc_mean,auroc_std,auprc_mean,auprc_std,f1_mean,f1_std
+Logistic Regression,0.5674,0.0183,0.4047,0.0169,0.0483,0.0118
+Random Forest,0.6296,0.0208,0.4718,0.021,0.1124,0.0326
+XGBoost,0.6468,0.0241,0.4918,0.0194,0.2945,0.0286

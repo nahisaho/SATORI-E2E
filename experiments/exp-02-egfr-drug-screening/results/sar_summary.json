@@ -1,0 +1,31 @@
+{
+  "n_total": 327,
+  "n_top15": 15,
+  "top15": {
+    "pchembl": {
+      "mean": 9.51,
+      "std": 0.43
+    },
+    "MW": {
+      "mean": 372.8,
+      "std": 45.8
+    },
+    "LogP": {
+      "mean": 2.91,
+      "std": 0.56
+    },
+    "TPSA": {
+      "mean": 83.7,
+      "std": 16.2
+    },
+    "bbb_non_penetrant_pct": 0.0,
+    "cyp_non_inhibitor_pct": 86.7,
+    "oral_bioavail_pct": 100.0,
+    "low_toxicity_pct": 100.0
+  },
+  "rest": {
+    "pchembl_mean": 8.19,
+    "MW_mean": 402.5,
+    "LogP_mean": 4.1
+  }
+}

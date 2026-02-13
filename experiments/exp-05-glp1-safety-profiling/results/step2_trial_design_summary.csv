@@ -1,0 +1,5 @@
+drug,n_trials,total_enrollment,median_enrollment,phase3_count,phase4_count
+semaglutide,4,24072,2629,4,0
+liraglutide,2,9622,4811,2,0
+dulaglutide,2,10879,5439,2,0
+tirzepatide,2,4418,2209,2,0

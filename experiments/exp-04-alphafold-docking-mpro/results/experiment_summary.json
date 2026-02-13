@@ -1,0 +1,39 @@
+{
+  "experiment": "Exp-04",
+  "title": "AlphaFold Structure Prediction \u00d7 Molecular Docking for SARS-CoV-2 Mpro",
+  "target": {
+    "uniprot": "P0DTD1",
+    "pdb": "7BQY",
+    "protein": "Main protease (Mpro / 3CLpro)",
+    "organism": "SARS-CoV-2"
+  },
+  "alphafold": {
+    "global_plddt": 80.0,
+    "mpro_mean_plddt": 81.55392156862744,
+    "pct_confident": 92.81045751633987
+  },
+  "experimental_structure": {
+    "pdb_id": "7BQY",
+    "resolution": 1.7,
+    "method": "X-RAY DIFFRACTION"
+  },
+  "pocket": {
+    "volume_A3": 406.9,
+    "catalytic_dyad": "His41-Cys145",
+    "subpockets": [
+      "S1",
+      "S1'",
+      "S2",
+      "S4"
+    ]
+  },
+  "screening": {
+    "total_compounds": 50,
+    "docked": 50,
+    "top1_name": "\u03b1-Ketoamide 13b",
+    "top1_score": -7.9,
+    "hits_below_minus7": 12,
+    "mean_score": -6.38
+  },
+  "elapsed_seconds": 25.0
+}

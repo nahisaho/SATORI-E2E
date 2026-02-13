@@ -1,0 +1,7 @@
+exposure,n_ivs,mean_f_stat,median_f_stat,min_f_stat,pct_strong,weak_iv_bias
+BMI,97,173.5,156.3,17.4,100.0,Low
+LDL-C,73,164.2,142.6,16.1,100.0,Low
+HDL-C,87,193.2,192.3,16.2,100.0,Low
+TG,56,161.1,131.4,16.0,100.0,Low
+SBP,65,161.9,132.6,18.5,100.0,Low
+CRP,34,189.5,184.4,30.5,100.0,Low

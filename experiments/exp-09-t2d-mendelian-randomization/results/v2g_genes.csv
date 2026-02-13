@@ -1,0 +1,16 @@
+gene,v2g_score,function,n_snps
+TCF7L2,0.95,"Wnt signaling, beta-cell",1
+PPARG,0.92,"Insulin sensitivity, adipogenesis",5
+HNF1A,0.91,"Hepatocyte nuclear factor, MODY3",6
+KCNJ11,0.9,"K+ channel, insulin secretion",4
+GCK,0.89,"Glucokinase, glucose sensing",3
+SLC30A8,0.88,"Zinc transporter, beta-cell",3
+FTO,0.85,"BMI-mediated, IRX3/IRX5",2
+GCKR,0.83,Glucokinase regulation,4
+IRS1,0.82,Insulin receptor substrate,2
+MTNR1B,0.8,"Melatonin receptor, insulin",3
+CDKAL1,0.78,"tRNA modification, beta-cell",4
+HHEX,0.76,"Homeobox, pancreas development",2
+IGF2BP2,0.74,IGF2 mRNA binding,0
+PROX1,0.72,"Transcription factor, beta-cell",1
+MC4R,0.7,"Melanocortin receptor, appetite",6

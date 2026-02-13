@@ -1,0 +1,5 @@
+,residues,volume_A3,character
+S1,"F140,L141,N142,G143,S144,C145,H163,E166,H172",120.5,polar
+S1',"T25,T26,L27,H41,C145",85.2,catalytic
+S2,"H41,M49,Y54,M165,D187",105.8,hydrophobic
+S4,"L167,F185,Q189,T190,Q192",90.8,mixed

@@ -1,0 +1,307 @@
+residue_index,plddt,confidence,is_active_site
+1,56.2,Low,False
+2,50.8,Low,False
+3,58.0,Low,False
+4,58.8,Low,False
+5,47.2,Very low,False
+6,74.8,Confident,False
+7,80.5,Confident,False
+8,78.7,Confident,False
+9,79.9,Confident,False
+10,81.6,Confident,False
+11,88.5,Confident,False
+12,88.1,Confident,False
+13,85.3,Confident,False
+14,89.5,Confident,False
+15,86.9,Confident,False
+16,81.6,Confident,False
+17,86.5,Confident,False
+18,81.2,Confident,False
+19,88.5,Confident,False
+20,84.8,Confident,False
+21,84.3,Confident,False
+22,82.3,Confident,False
+23,89.9,Confident,False
+24,84.4,Confident,False
+25,88.3,Confident,True
+26,88.6,Confident,True
+27,92.1,Very high,True
+28,86.5,Confident,False
+29,86.7,Confident,False
+30,86.7,Confident,False
+31,93.6,Very high,False
+32,83.4,Confident,False
+33,83.0,Confident,False
+34,81.7,Confident,False
+35,87.5,Confident,False
+36,89.5,Confident,False
+37,84.5,Confident,False
+38,81.6,Confident,False
+39,81.7,Confident,False
+40,87.6,Confident,False
+41,93.0,Very high,True
+42,87.2,Confident,False
+43,82.3,Confident,False
+44,90.9,Very high,True
+45,85.5,Confident,False
+46,85.9,Confident,False
+47,88.5,Confident,False
+48,85.9,Confident,False
+49,92.7,Very high,True
+50,85.3,Confident,False
+51,86.2,Confident,False
+52,87.5,Confident,False
+53,79.2,Confident,False
+54,83.7,Confident,False
+55,83.1,Confident,False
+56,82.4,Confident,False
+57,83.9,Confident,False
+58,91.0,Very high,False
+59,81.5,Confident,False
+60,88.9,Confident,False
+61,78.3,Confident,False
+62,83.7,Confident,False
+63,85.7,Confident,False
+64,87.3,Confident,False
+65,87.8,Confident,False
+66,88.2,Confident,False
+67,83.6,Confident,False
+68,83.2,Confident,False
+69,88.4,Confident,False
+70,84.2,Confident,False
+71,79.9,Confident,False
+72,80.5,Confident,False
+73,81.3,Confident,False
+74,87.0,Confident,False
+75,85.6,Confident,False
+76,87.8,Confident,False
+77,83.3,Confident,False
+78,85.6,Confident,False
+79,87.5,Confident,False
+80,83.8,Confident,False
+81,86.8,Confident,False
+82,82.4,Confident,False
+83,83.5,Confident,False
+84,83.5,Confident,False
+85,80.2,Confident,False
+86,86.9,Confident,False
+87,83.1,Confident,False
+88,85.0,Confident,False
+89,86.9,Confident,False
+90,86.8,Confident,False
+91,87.7,Confident,False
+92,84.6,Confident,False
+93,83.3,Confident,False
+94,84.7,Confident,False
+95,78.3,Confident,False
+96,79.2,Confident,False
+97,79.7,Confident,False
+98,81.0,Confident,False
+99,86.6,Confident,False
+100,81.4,Confident,False
+101,68.5,Low,False
+102,75.2,Confident,False
+103,68.6,Low,False
+104,73.0,Confident,False
+105,66.3,Low,False
+106,69.2,Low,False
+107,66.2,Low,False
+108,68.6,Low,False
+109,73.4,Confident,False
+110,63.1,Low,False
+111,71.7,Confident,False
+112,71.0,Confident,False
+113,67.6,Low,False
+114,64.2,Low,False
+115,70.3,Confident,False
+116,67.9,Low,False
+117,70.9,Confident,False
+118,70.1,Confident,False
+119,76.4,Confident,False
+120,84.0,Confident,False
+121,80.9,Confident,False
+122,85.7,Confident,False
+123,85.9,Confident,False
+124,90.4,Very high,False
+125,88.3,Confident,False
+126,86.4,Confident,False
+127,90.9,Very high,False
+128,80.2,Confident,False
+129,82.4,Confident,False
+130,81.3,Confident,False
+131,83.4,Confident,False
+132,79.5,Confident,False
+133,87.5,Confident,False
+134,84.1,Confident,False
+135,79.1,Confident,False
+136,80.9,Confident,False
+137,86.3,Confident,False
+138,88.4,Confident,False
+139,93.0,Very high,False
+140,98.0,Very high,True
+141,91.7,Very high,True
+142,86.0,Confident,True
+143,81.5,Confident,True
+144,91.1,Very high,True
+145,86.7,Confident,True
+146,83.3,Confident,False
+147,82.6,Confident,False
+148,84.4,Confident,False
+149,89.3,Confident,False
+150,85.6,Confident,False
+151,84.4,Confident,False
+152,80.9,Confident,False
+153,78.3,Confident,False
+154,83.1,Confident,False
+155,84.8,Confident,False
+156,92.1,Very high,False
+157,85.5,Confident,False
+158,88.9,Confident,False
+159,83.0,Confident,False
+160,80.3,Confident,False
+161,81.1,Confident,False
+162,82.1,Confident,False
+163,98.0,Very high,True
+164,86.7,Confident,True
+165,93.4,Very high,True
+166,86.4,Confident,True
+167,93.7,Very high,True
+168,91.5,Very high,True
+169,89.4,Confident,True
+170,89.8,Confident,True
+171,82.4,Confident,False
+172,91.8,Very high,True
+173,83.2,Confident,False
+174,80.1,Confident,False
+175,79.9,Confident,False
+176,85.7,Confident,False
+177,91.3,Very high,False
+178,85.6,Confident,False
+179,84.5,Confident,False
+180,86.1,Confident,False
+181,90.2,Very high,False
+182,85.9,Confident,False
+183,83.4,Confident,False
+184,89.4,Confident,False
+185,86.7,Confident,False
+186,91.1,Very high,False
+187,90.7,Very high,True
+188,85.1,Confident,True
+189,84.5,Confident,True
+190,96.6,Very high,True
+191,96.9,Very high,True
+192,89.3,Confident,True
+193,83.5,Confident,False
+194,90.8,Very high,False
+195,80.6,Confident,False
+196,81.4,Confident,False
+197,87.6,Confident,False
+198,83.4,Confident,False
+199,85.0,Confident,False
+200,84.3,Confident,False
+201,81.4,Confident,False
+202,85.6,Confident,False
+203,80.4,Confident,False
+204,82.6,Confident,False
+205,71.8,Confident,False
+206,79.8,Confident,False
+207,76.6,Confident,False
+208,75.1,Confident,False
+209,76.5,Confident,False
+210,78.7,Confident,False
+211,83.7,Confident,False
+212,74.7,Confident,False
+213,80.1,Confident,False
+214,78.1,Confident,False
+215,78.7,Confident,False
+216,84.0,Confident,False
+217,82.2,Confident,False
+218,85.3,Confident,False
+219,79.4,Confident,False
+220,77.2,Confident,False
+221,79.1,Confident,False
+222,81.0,Confident,False
+223,80.7,Confident,False
+224,75.7,Confident,False
+225,80.4,Confident,False
+226,80.9,Confident,False
+227,90.1,Very high,False
+228,87.5,Confident,False
+229,76.6,Confident,False
+230,78.9,Confident,False
+231,74.1,Confident,False
+232,77.6,Confident,False
+233,81.3,Confident,False
+234,84.8,Confident,False
+235,77.1,Confident,False
+236,77.4,Confident,False
+237,71.4,Confident,False
+238,79.3,Confident,False
+239,75.8,Confident,False
+240,77.9,Confident,False
+241,76.5,Confident,False
+242,79.6,Confident,False
+243,73.0,Confident,False
+244,74.1,Confident,False
+245,88.5,Confident,False
+246,74.9,Confident,False
+247,75.6,Confident,False
+248,87.3,Confident,False
+249,91.6,Very high,False
+250,75.3,Confident,False
+251,78.5,Confident,False
+252,81.4,Confident,False
+253,86.9,Confident,False
+254,76.1,Confident,False
+255,79.0,Confident,False
+256,83.1,Confident,False
+257,81.7,Confident,False
+258,78.5,Confident,False
+259,79.5,Confident,False
+260,74.5,Confident,False
+261,79.0,Confident,False
+262,78.9,Confident,False
+263,80.9,Confident,False
+264,77.8,Confident,False
+265,81.9,Confident,False
+266,84.1,Confident,False
+267,80.6,Confident,False
+268,81.4,Confident,False
+269,80.2,Confident,False
+270,80.0,Confident,False
+271,77.1,Confident,False
+272,81.3,Confident,False
+273,79.6,Confident,False
+274,88.4,Confident,False
+275,86.3,Confident,False
+276,81.5,Confident,False
+277,76.9,Confident,False
+278,75.6,Confident,False
+279,84.8,Confident,False
+280,81.1,Confident,False
+281,81.9,Confident,False
+282,73.0,Confident,False
+283,83.7,Confident,False
+284,81.8,Confident,False
+285,75.6,Confident,False
+286,78.1,Confident,False
+287,81.1,Confident,False
+288,80.2,Confident,False
+289,78.8,Confident,False
+290,79.6,Confident,False
+291,79.0,Confident,False
+292,80.6,Confident,False
+293,85.9,Confident,False
+294,69.7,Low,False
+295,79.1,Confident,False
+296,80.7,Confident,False
+297,81.2,Confident,False
+298,78.5,Confident,False
+299,73.0,Confident,False
+300,81.3,Confident,False
+301,61.9,Low,False
+302,48.9,Very low,False
+303,58.5,Low,False
+304,53.7,Low,False
+305,54.8,Low,False
+306,50.8,Low,False

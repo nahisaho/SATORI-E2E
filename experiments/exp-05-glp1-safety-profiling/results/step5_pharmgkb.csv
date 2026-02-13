@@ -1,0 +1,11 @@
+drug,gene,variant,effect,evidence_level,source
+semaglutide,GLP1R,rs6923761,Gly168Ser; reduced receptor signaling → variable weight loss response,2A,PharmGKB + GWAS
+semaglutide,TCF7L2,rs7903146,T2D risk allele; may modulate HbA1c response to GLP-1 RA,2A,LEADER/SUSTAIN sub-analysis
+liraglutide,GLP1R,rs6923761,Gly168Ser; reduced GLP-1R signaling efficiency,2A,PharmGKB
+liraglutide,SORCS1,rs1416406,Associated with differential weight loss response,3,GWAS Catalog
+dulaglutide,GLP1R,rs6923761,Common PGx variant across GLP-1 RA class,2A,PharmGKB
+dulaglutide,TCF7L2,rs7903146,Modulates glycemic response magnitude,2B,REWIND sub-analysis
+tirzepatide,GLP1R,rs6923761,GLP-1R component response modifier,3,Extrapolated from class
+tirzepatide,GIPR,rs10423928,GIP receptor variant; may affect dual agonism efficacy,3,SURPASS PGx sub-study
+all GLP-1 RAs,CNR1,rs1049353,Endocannabinoid receptor variant; appetite modulation,3,Functional studies
+all GLP-1 RAs,DPP4,rs3788979,DPP-4 activity variant; modulates GLP-1 degradation rate,3,PK studies

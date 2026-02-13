@@ -1,0 +1,70 @@
+{
+  "experiment": "Exp-10",
+  "title": "DDI Prediction via Graph Neural Network (FAERS + DGIdb)",
+  "date": "2026-02-14T07:15:36.576867",
+  "elapsed_seconds": 26.3,
+  "ddi_pairs": 4186,
+  "positive_ddis": 1424,
+  "negative_ddis": 2762,
+  "graph_statistics": {
+    "total_nodes": 128,
+    "drug_nodes": 92,
+    "target_nodes": 36,
+    "total_edges_feat_graph": 277,
+    "ddi_edges_total": 1424,
+    "drug_target_edges": 277,
+    "density": 0.0341,
+    "avg_degree": 4.33,
+    "connected_components": 1
+  },
+  "gat_performance": {
+    "auroc_mean": 0.7306,
+    "auprc_mean": 0.6086,
+    "f1_mean": 0.5519
+  },
+  "baseline_performance": [
+    {
+      "model": "Logistic Regression",
+      "auroc_mean": 0.5674,
+      "auroc_std": 0.0183,
+      "auprc_mean": 0.4047,
+      "auprc_std": 0.0169,
+      "f1_mean": 0.0483,
+      "f1_std": 0.0118
+    },
+    {
+      "model": "Random Forest",
+      "auroc_mean": 0.6296,
+      "auroc_std": 0.0208,
+      "auprc_mean": 0.4718,
+      "auprc_std": 0.021,
+      "f1_mean": 0.1124,
+      "f1_std": 0.0326
+    },
+    {
+      "model": "XGBoost",
+      "auroc_mean": 0.6468,
+      "auroc_std": 0.0241,
+      "auprc_mean": 0.4918,
+      "auprc_std": 0.0194,
+      "f1_mean": 0.2945,
+      "f1_std": 0.0286
+    }
+  ],
+  "figures": [
+    "fig1_roc_curves.png",
+    "fig2_pr_curves.png",
+    "fig3_performance_comparison.png",
+    "fig4_ddt_network.png",
+    "fig5_gnn_explainer.png",
+    "fig6_prr_distribution.png",
+    "fig7_ae_heatmap.png"
+  ],
+  "tools_used": [
+    "FAERS_count_death_related_by_drug",
+    "DGIdb_get_drug_gene_interactions",
+    "PubChem_get_compound_properties_by_CID",
+    "ChEMBL_get_molecule",
+    "FDA_get_drug_name_by_warnings"
+  ]
+}

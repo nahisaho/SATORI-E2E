@@ -1,0 +1,193 @@
+{
+  "experiment": "Exp-02",
+  "target": "CHEMBL203",
+  "n_total": 327,
+  "weights": {
+    "activity": 0.4,
+    "admet": 0.35,
+    "toxicity_penalty": 0.25
+  },
+  "top_candidates": [
+    {
+      "rank": 1,
+      "molecule_chembl_id": "CHEMBL166093",
+      "pchembl_value": 9.74,
+      "mpo_score": 0.5078819443598765,
+      "bbb_penetrant": 1,
+      "cyp_inhibitor": 0,
+      "toxicity_score": 0.0,
+      "oral_bioavailability": 1,
+      "MW": 390.2410000000001,
+      "LogP": 2.2959999999999994
+    },
+    {
+      "rank": 2,
+      "molecule_chembl_id": "CHEMBL165864",
+      "pchembl_value": 9.72,
+      "mpo_score": 0.5015472221382717,
+      "bbb_penetrant": 1,
+      "cyp_inhibitor": 0,
+      "toxicity_score": 0.0,
+      "oral_bioavailability": 1,
+      "MW": 360.21500000000003,
+      "LogP": 2.9351000000000003
+    },
+    {
+      "rank": 3,
+      "molecule_chembl_id": "CHEMBL29197",
+      "pchembl_value": 10.6,
+      "mpo_score": 0.4996624998888889,
+      "bbb_penetrant": 1,
+      "cyp_inhibitor": 1,
+      "toxicity_score": 0.0,
+      "oral_bioavailability": 1,
+      "MW": 360.2110000000001,
+      "LogP": 4.153100000000003
+    },
+    {
+      "rank": 4,
+      "molecule_chembl_id": "CHEMBL161956",
+      "pchembl_value": 9.66,
+      "mpo_score": 0.49339305547345685,
+      "bbb_penetrant": 1,
+      "cyp_inhibitor": 0,
+      "toxicity_score": 0.0,
+      "oral_bioavailability": 1,
+      "MW": 374.2420000000001,
+      "LogP": 2.9594000000000005
+    },
+    {
+      "rank": 5,
+      "molecule_chembl_id": "CHEMBL127041",
+      "pchembl_value": 9.62,
+      "mpo_score": 0.49043611103024687,
+      "bbb_penetrant": 1,
+      "cyp_inhibitor": 0,
+      "toxicity_score": 0.0,
+      "oral_bioavailability": 1,
+      "MW": 360.21500000000003,
+      "LogP": 2.9351000000000003
+    },
+    {
+      "rank": 6,
+      "molecule_chembl_id": "CHEMBL53426",
+      "pchembl_value": 9.6,
+      "mpo_score": 0.481126388808642,
+      "bbb_penetrant": 1,
+      "cyp_inhibitor": 0,
+      "toxicity_score": 0.0,
+      "oral_bioavailability": 1,
+      "MW": 411.26700000000017,
+      "LogP": 3.3035999999999994
+    },
+    {
+      "rank": 7,
+      "molecule_chembl_id": "CHEMBL355816",
+      "pchembl_value": 9.55,
+      "mpo_score": 0.4805583332546297,
+      "bbb_penetrant": 1,
+      "cyp_inhibitor": 0,
+      "toxicity_score": 0.0,
+      "oral_bioavailability": 1,
+      "MW": 374.19800000000004,
+      "LogP": 3.027400000000001
+    },
+    {
+      "rank": 8,
+      "molecule_chembl_id": "CHEMBL351629",
+      "pchembl_value": 9.36,
+      "mpo_score": 0.4579597221493827,
+      "bbb_penetrant": 1,
+      "cyp_inhibitor": 0,
+      "toxicity_score": 0.0,
+      "oral_bioavailability": 1,
+      "MW": 388.225,
+      "LogP": 3.051700000000001
+    },
+    {
+      "rank": 9,
+      "molecule_chembl_id": "CHEMBL165547",
+      "pchembl_value": 9.25,
+      "mpo_score": 0.45194999993055557,
+      "bbb_penetrant": 1,
+      "cyp_inhibitor": 0,
+      "toxicity_score": 0.0,
+      "oral_bioavailability": 1,
+      "MW": 404.26800000000003,
+      "LogP": 2.3202999999999996
+    },
+    {
+      "rank": 10,
+      "molecule_chembl_id": "CHEMBL53428",
+      "pchembl_value": 10.05,
+      "mpo_score": 0.4441513887947532,
+      "bbb_penetrant": 1,
+      "cyp_inhibitor": 1,
+      "toxicity_score": 0.0,
+      "oral_bioavailability": 1,
+      "MW": 344.216,
+      "LogP": 3.5969000000000015
+    },
+    {
+      "rank": 11,
+      "molecule_chembl_id": "CHEMBL415738",
+      "pchembl_value": 9.0,
+      "mpo_score": 0.44123472216049386,
+      "bbb_penetrant": 1,
+      "cyp_inhibitor": 0,
+      "toxicity_score": 0.0,
+      "oral_bioavailability": 1,
+      "MW": 244.298,
+      "LogP": 1.9328199999999995
+    },
+    {
+      "rank": 12,
+      "molecule_chembl_id": "CHEMBL162622",
+      "pchembl_value": 9.19,
+      "mpo_score": 0.4369708332657407,
+      "bbb_penetrant": 1,
+      "cyp_inhibitor": 0,
+      "toxicity_score": 0.0,
+      "oral_bioavailability": 1,
+      "MW": 429.32200000000034,
+      "LogP": 3.2750000000000012
+    },
+    {
+      "rank": 13,
+      "molecule_chembl_id": "CHEMBL299622",
+      "pchembl_value": 9.12,
+      "mpo_score": 0.43531805549012337,
+      "bbb_penetrant": 1,
+      "cyp_inhibitor": 0,
+      "toxicity_score": 0.0,
+      "oral_bioavailability": 1,
+      "MW": 331.177,
+      "LogP": 2.967600000000001
+    },
+    {
+      "rank": 14,
+      "molecule_chembl_id": "CHEMBL294475",
+      "pchembl_value": 9.09,
+      "mpo_score": 0.43128472215771607,
+      "bbb_penetrant": 1,
+      "cyp_inhibitor": 0,
+      "toxicity_score": 0.0,
+      "oral_bioavailability": 1,
+      "MW": 430.31000000000034,
+      "LogP": 2.67
+    },
+    {
+      "rank": 15,
+      "molecule_chembl_id": "CHEMBL126372",
+      "pchembl_value": 9.04,
+      "mpo_score": 0.43010416660370365,
+      "bbb_penetrant": 1,
+      "cyp_inhibitor": 0,
+      "toxicity_score": 0.0,
+      "oral_bioavailability": 1,
+      "MW": 390.2410000000001,
+      "LogP": 2.2960000000000003
+    }
+  ],
+  "timestamp": "2026-02-13T13:49:11.686987"
+}

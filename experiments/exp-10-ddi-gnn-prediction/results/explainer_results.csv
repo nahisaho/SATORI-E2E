@@ -1,0 +1,21 @@
+drug_a,drug_b,adverse_event,prr,shared_targets,n_shared_targets,top_important_nodes,attention_score
+Lithium,Ibuprofen,Nephrotoxicity,23.88,None,0,Na+/K+-ATPase(0.99); CYP2D6(0.595); Kappa-opioid(0.526); CYP2C19(0.5); CYP3A4(0.353),0.619
+Clopidogrel,Omeprazole,Reduced efficacy,23.01,P-gp/ABCB1,1,P-gp/ABCB1(0.985); Beta1-AR(0.871); H+/K+-ATPase(0.665); hERG(0.247); CYP3A4(0.204),0.986
+Rivaroxaban,Ketoconazole,Bleeding,22.69,None,0,P-gp/ABCB1(0.978); OATP1B1(0.706); CYP2C9(0.656); 14alpha-demethylase(0.559); Factor Xa(0.523),0.644
+Amiodarone,Simvastatin,Rhabdomyolysis,21.53,None,0,ACE(0.531); Beta1-AR(0.449); CYP2C9(0.318); hERG(0.304),0.919
+Tamoxifen,Fluoxetine,Reduced efficacy,20.94,None,0,CYP2D6(0.931); VEGFR(0.736); CYP2C19(0.302); Mu-opioid(0.2); CYP3A4(0.167),0.834
+Warfarin,Ciprofloxacin,Bleeding,20.15,None,0,ACE(0.853); P-gp/ABCB1(0.512); AT1R(0.466); 14alpha-demethylase(0.325),0.817
+Clopidogrel,Methotrexate,Hypoglycemia,19.98,None,0,P-gp/ABCB1(0.843); Calcineurin(0.754); Beta1-AR(0.379); DHFR(0.327); hERG(0.199),0.776
+Morphine,Sunitinib,Arrhythmia,19.98,CYP2D6,1,CYP3A4(0.898); P-gp/ABCB1(0.87); EGFR(0.768); CYP2D6(0.485); Kappa-opioid(0.21),0.626
+Aspirin,Morphine,Respiratory depression,19.95,CYP3A4; Kappa-opioid,2,Kappa-opioid(1.0); COX-2(0.7); CYP3A4(0.566); CYP2D6(0.255),0.699
+Rifampin,Fluconazole,Cardiac arrest,19.95,CYP3A4,1,CYP3A4(1.0); CYP1A2(0.711); 14alpha-demethylase(0.462); OATP1B1(0.326); P-gp/ABCB1(0.158),0.773
+Warfarin,Azathioprine,Steven-Johnson syndrome,19.94,None,0,P-gp/ABCB1(0.752); ACE(0.685); AT1R(0.39); OATP1B1(0.286),0.783
+Valproic acid,Ibrutinib,Bleeding,19.94,None,0,P-gp/ABCB1(0.543); D2R(0.367); Na+/K+-ATPase(0.269); CYP3A4(0.226); GABA-A(0.185),0.986
+Heparin,Sitagliptin,Hepatotoxicity,19.93,CYP3A4,1,Thrombin(0.946); GLP-1R(0.892); P-gp/ABCB1(0.76); OATP1B1(0.644); CYP3A4(0.545),0.615
+Atorvastatin,Sorafenib,Pancreatitis,19.93,CYP3A4,1,EGFR(0.856); P-gp/ABCB1(0.602); CYP3A4(0.544); CYP2D6(0.5); CYP2C9(0.158),0.985
+Tacrolimus,Esomeprazole,Serotonin syndrome,19.92,CYP3A4; P-gp/ABCB1,2,CYP3A4(1.0); H+/K+-ATPase(0.947); CYP2C19(0.754); P-gp/ABCB1(0.627),0.954
+Duloxetine,Quetiapine,Serotonin syndrome,19.92,CYP3A4,1,CYP3A4(1.0); CYP1A2(0.99); GABA-A(0.857); Na+/K+-ATPase(0.716); CYP2D6(0.644),0.769
+Lisinopril,Tacrolimus,Seizure,19.91,CYP3A4; P-gp/ABCB1,2,CYP3A4(1.0); CYP2C9(0.75); P-gp/ABCB1(0.668); AT1R(0.571),0.823
+Lisinopril,Prednisone,Anaphylaxis,19.87,P-gp/ABCB1,1,AT1R(0.991); P-gp/ABCB1(0.826); DHFR(0.617); CYP3A4(0.508); OATP1B1(0.304),0.631
+Carbamazepine,Levetiracetam,Bleeding,19.85,CYP2C9; CYP2C19,2,CYP2C9(1.0); Na+/K+-ATPase(0.467); CYP2C19(0.467); NMDA-R(0.127),0.629
+Rivaroxaban,Pregabalin,Arrhythmia,19.85,None,0,Kappa-opioid(0.466); Factor Xa(0.436); COX-2(0.411); Thrombin(0.313); CYP2C9(0.266),0.658

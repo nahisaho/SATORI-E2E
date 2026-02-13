@@ -1,0 +1,81 @@
+drug,pt,prr_signal,ror_signal,rr_signal,ic_signal,n_criteria_met,consensus_signal,priority
+semaglutide,Nausea,True,True,True,True,4,True,HIGH
+semaglutide,Vomiting,True,True,True,True,4,True,HIGH
+semaglutide,Diarrhoea,True,True,True,True,4,True,HIGH
+semaglutide,Constipation,False,True,False,True,2,True,MODERATE
+semaglutide,Abdominal pain,True,True,False,True,3,True,HIGH
+semaglutide,Pancreatitis,False,False,True,False,1,False,LOW
+semaglutide,Pancreatitis acute,False,False,True,False,1,False,LOW
+semaglutide,Gastroparesis,True,True,True,True,4,True,HIGH
+semaglutide,Intestinal obstruction,False,False,False,False,0,False,LOW
+semaglutide,Cholelithiasis,True,True,True,True,4,True,HIGH
+semaglutide,Cholecystitis,False,True,True,True,3,True,HIGH
+semaglutide,Injection site reaction,False,True,True,True,3,True,HIGH
+semaglutide,Hypoglycaemia,True,True,False,True,3,True,HIGH
+semaglutide,Thyroid cancer,False,False,False,False,0,False,LOW
+semaglutide,Medullary thyroid cancer,False,False,False,False,0,False,LOW
+semaglutide,Thyroid C-cell hyperplasia,True,True,True,True,4,True,HIGH
+semaglutide,Acute kidney injury,False,False,False,False,0,False,LOW
+semaglutide,Diabetic retinopathy,True,True,False,True,3,True,HIGH
+semaglutide,Suicidal ideation,False,False,False,False,0,False,LOW
+semaglutide,Depression,False,False,False,False,0,False,LOW
+liraglutide,Nausea,True,True,True,True,4,True,HIGH
+liraglutide,Vomiting,False,True,True,True,3,True,HIGH
+liraglutide,Diarrhoea,True,True,True,True,4,True,HIGH
+liraglutide,Constipation,False,True,False,True,2,True,MODERATE
+liraglutide,Abdominal pain,False,True,False,True,2,True,MODERATE
+liraglutide,Pancreatitis,False,False,True,False,1,False,LOW
+liraglutide,Pancreatitis acute,False,False,True,False,1,False,LOW
+liraglutide,Gastroparesis,True,True,True,True,4,True,HIGH
+liraglutide,Intestinal obstruction,False,False,False,False,0,False,LOW
+liraglutide,Cholelithiasis,False,True,False,True,2,True,MODERATE
+liraglutide,Cholecystitis,False,True,True,True,3,True,HIGH
+liraglutide,Injection site reaction,False,True,True,True,3,True,HIGH
+liraglutide,Hypoglycaemia,True,True,True,True,4,True,HIGH
+liraglutide,Thyroid cancer,False,False,False,False,0,False,LOW
+liraglutide,Medullary thyroid cancer,False,False,True,False,1,False,LOW
+liraglutide,Thyroid C-cell hyperplasia,True,True,True,True,4,True,HIGH
+liraglutide,Acute kidney injury,False,False,True,False,1,False,LOW
+liraglutide,Diabetic retinopathy,True,True,False,True,3,True,HIGH
+liraglutide,Suicidal ideation,False,False,False,False,0,False,LOW
+liraglutide,Depression,False,False,False,False,0,False,LOW
+dulaglutide,Nausea,True,True,True,True,4,True,HIGH
+dulaglutide,Vomiting,False,True,True,True,3,True,HIGH
+dulaglutide,Diarrhoea,True,True,True,True,4,True,HIGH
+dulaglutide,Constipation,False,True,False,True,2,True,MODERATE
+dulaglutide,Abdominal pain,False,True,False,True,2,True,MODERATE
+dulaglutide,Pancreatitis,False,False,True,False,1,False,LOW
+dulaglutide,Pancreatitis acute,False,False,True,False,1,False,LOW
+dulaglutide,Gastroparesis,True,True,True,True,4,True,HIGH
+dulaglutide,Intestinal obstruction,False,False,False,False,0,False,LOW
+dulaglutide,Cholelithiasis,False,True,False,True,2,True,MODERATE
+dulaglutide,Cholecystitis,False,False,False,True,1,False,LOW
+dulaglutide,Injection site reaction,True,True,True,True,4,True,HIGH
+dulaglutide,Hypoglycaemia,True,True,False,True,3,True,HIGH
+dulaglutide,Thyroid cancer,False,False,False,False,0,False,LOW
+dulaglutide,Medullary thyroid cancer,False,False,False,False,0,False,LOW
+dulaglutide,Thyroid C-cell hyperplasia,False,False,False,True,1,False,LOW
+dulaglutide,Acute kidney injury,False,False,False,False,0,False,LOW
+dulaglutide,Diabetic retinopathy,True,True,False,True,3,True,HIGH
+dulaglutide,Suicidal ideation,False,False,False,False,0,False,LOW
+dulaglutide,Depression,False,False,False,False,0,False,LOW
+tirzepatide,Nausea,True,True,True,True,4,True,HIGH
+tirzepatide,Vomiting,True,True,True,True,4,True,HIGH
+tirzepatide,Diarrhoea,True,True,True,True,4,True,HIGH
+tirzepatide,Constipation,True,True,True,True,4,True,HIGH
+tirzepatide,Abdominal pain,False,True,False,True,2,True,MODERATE
+tirzepatide,Pancreatitis,False,False,False,False,0,False,LOW
+tirzepatide,Pancreatitis acute,False,False,False,False,0,False,LOW
+tirzepatide,Gastroparesis,True,True,True,True,4,True,HIGH
+tirzepatide,Intestinal obstruction,False,False,True,False,1,False,LOW
+tirzepatide,Cholelithiasis,False,True,False,True,2,True,MODERATE
+tirzepatide,Cholecystitis,False,True,True,True,3,True,HIGH
+tirzepatide,Injection site reaction,False,True,True,True,3,True,HIGH
+tirzepatide,Hypoglycaemia,False,True,False,True,2,True,MODERATE
+tirzepatide,Thyroid cancer,False,False,False,False,0,False,LOW
+tirzepatide,Medullary thyroid cancer,False,False,False,False,0,False,LOW
+tirzepatide,Thyroid C-cell hyperplasia,False,False,False,True,1,False,LOW
+tirzepatide,Acute kidney injury,False,False,False,False,0,False,LOW
+tirzepatide,Diabetic retinopathy,True,True,False,True,3,True,HIGH
+tirzepatide,Suicidal ideation,False,False,False,False,0,False,LOW
+tirzepatide,Depression,False,False,False,False,0,False,LOW

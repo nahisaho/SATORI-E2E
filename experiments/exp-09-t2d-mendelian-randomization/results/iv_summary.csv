@@ -1,0 +1,7 @@
+exposure,unit,n_total_ivs,n_strong_ivs,mean_f_stat,n_gwas
+BMI,kg/m²,97,97,173.5,681275
+LDL-C,mmol/L,73,73,164.2,440546
+HDL-C,mmol/L,87,87,193.2,440546
+TG,mmol/L,56,56,161.1,440546
+SBP,mmHg,65,65,161.9,757601
+CRP,mg/L,34,34,189.5,204402

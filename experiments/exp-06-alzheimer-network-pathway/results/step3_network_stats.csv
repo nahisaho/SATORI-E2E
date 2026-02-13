@@ -1,0 +1,2 @@
+nodes,edges,density,avg_degree,avg_clustering,connected_components,lcc_nodes,lcc_edges,diameter,avg_shortest_path
+82,591,0.178,14.41,0.588,2,80,590,4,2.08

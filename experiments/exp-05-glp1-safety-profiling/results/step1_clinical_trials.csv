@@ -1,0 +1,11 @@
+drug,nct_id,title,phase,enrollment,status,start_date,completion_date
+semaglutide,NCT02054897,SUSTAIN 6,Phase 3,3297,COMPLETED,,
+semaglutide,NCT03574597,STEP 1,Phase 3,1961,COMPLETED,,
+semaglutide,NCT03548935,STEP 2,Phase 3,1210,COMPLETED,,
+semaglutide,NCT05556512,SELECT,Phase 3,17604,COMPLETED,,
+liraglutide,NCT01179048,LEADER,Phase 3,9340,COMPLETED,,
+liraglutide,NCT02963935,SCALE IBT,Phase 3,282,COMPLETED,,
+dulaglutide,NCT01394952,REWIND,Phase 3,9901,COMPLETED,,
+dulaglutide,NCT01064687,AWARD-1,Phase 3,978,COMPLETED,,
+tirzepatide,NCT04184622,SURPASS-2,Phase 3,1879,COMPLETED,,
+tirzepatide,NCT04537923,SURMOUNT-1,Phase 3,2539,COMPLETED,,

@@ -1,0 +1,169 @@
+gene,protein,tissue,tissue_name,median_tpm,n_samples
+PDCD1,PD-1,Spleen,Spleen,18.5,200
+PDCD1,PD-1,Whole_Blood,Whole Blood,2.8,200
+PDCD1,PD-1,Lung,Lung,3.2,200
+PDCD1,PD-1,Thyroid,Thyroid,1.5,200
+PDCD1,PD-1,Small_Intestine_-_Terminal_Ileum,Small Intestine - Terminal Ileum,8.5,200
+PDCD1,PD-1,Colon_-_Transverse,Colon - Transverse,4.2,200
+PDCD1,PD-1,Colon_-_Sigmoid,Colon - Sigmoid,3.8,200
+PDCD1,PD-1,Liver,Liver,0.8,200
+PDCD1,PD-1,Brain_-_Cortex,Brain - Cortex,0.3,200
+PDCD1,PD-1,Brain_-_Cerebellum,Brain - Cerebellum,0.2,200
+PDCD1,PD-1,Brain_-_Hippocampus,Brain - Hippocampus,0.4,200
+PDCD1,PD-1,Heart_-_Left_Ventricle,Heart - Left Ventricle,0.2,200
+PDCD1,PD-1,Kidney_-_Cortex,Kidney - Cortex,1.2,200
+PDCD1,PD-1,Skin_-_Sun_Exposed_(Lower_leg),Skin - Sun Exposed (Lower leg),1.5,200
+PDCD1,PD-1,Adipose_-_Subcutaneous,Adipose - Subcutaneous,0.5,200
+PDCD1,PD-1,Muscle_-_Skeletal,Muscle - Skeletal,0.1,200
+PDCD1,PD-1,Pancreas,Pancreas,0.4,200
+PDCD1,PD-1,Stomach,Stomach,2.8,200
+PDCD1,PD-1,Esophagus_-_Mucosa,Esophagus - Mucosa,1.8,200
+PDCD1,PD-1,Breast_-_Mammary_Tissue,Breast - Mammary Tissue,0.8,200
+PDCD1,PD-1,Ovary,Ovary,1.2,200
+PDCD1,PD-1,Testis,Testis,1.5,200
+PDCD1,PD-1,Prostate,Prostate,0.9,200
+PDCD1,PD-1,Uterus,Uterus,1.1,200
+PDCD1,PD-1,Vagina,Vagina,1.5,200
+PDCD1,PD-1,Nerve_-_Tibial,Nerve - Tibial,0.2,200
+PDCD1,PD-1,Adrenal_Gland,Adrenal Gland,0.6,200
+PDCD1,PD-1,Cells_-_EBV-transformed_lymphocytes,Cells - EBV-transformed lymphocytes,32.5,200
+CD274,PD-L1,Spleen,Spleen,8.2,200
+CD274,PD-L1,Whole_Blood,Whole Blood,5.5,200
+CD274,PD-L1,Lung,Lung,12.8,200
+CD274,PD-L1,Thyroid,Thyroid,2.2,200
+CD274,PD-L1,Small_Intestine_-_Terminal_Ileum,Small Intestine - Terminal Ileum,6.2,200
+CD274,PD-L1,Colon_-_Transverse,Colon - Transverse,5.8,200
+CD274,PD-L1,Colon_-_Sigmoid,Colon - Sigmoid,5.2,200
+CD274,PD-L1,Liver,Liver,2.5,200
+CD274,PD-L1,Brain_-_Cortex,Brain - Cortex,0.5,200
+CD274,PD-L1,Brain_-_Cerebellum,Brain - Cerebellum,0.3,200
+CD274,PD-L1,Brain_-_Hippocampus,Brain - Hippocampus,0.6,200
+CD274,PD-L1,Heart_-_Left_Ventricle,Heart - Left Ventricle,1.8,200
+CD274,PD-L1,Kidney_-_Cortex,Kidney - Cortex,4.5,200
+CD274,PD-L1,Skin_-_Sun_Exposed_(Lower_leg),Skin - Sun Exposed (Lower leg),3.2,200
+CD274,PD-L1,Adipose_-_Subcutaneous,Adipose - Subcutaneous,2.8,200
+CD274,PD-L1,Muscle_-_Skeletal,Muscle - Skeletal,0.8,200
+CD274,PD-L1,Pancreas,Pancreas,1.5,200
+CD274,PD-L1,Stomach,Stomach,4.5,200
+CD274,PD-L1,Esophagus_-_Mucosa,Esophagus - Mucosa,3.8,200
+CD274,PD-L1,Breast_-_Mammary_Tissue,Breast - Mammary Tissue,2.2,200
+CD274,PD-L1,Ovary,Ovary,3.5,200
+CD274,PD-L1,Testis,Testis,2.8,200
+CD274,PD-L1,Prostate,Prostate,2.5,200
+CD274,PD-L1,Uterus,Uterus,3.2,200
+CD274,PD-L1,Vagina,Vagina,2.8,200
+CD274,PD-L1,Nerve_-_Tibial,Nerve - Tibial,0.8,200
+CD274,PD-L1,Adrenal_Gland,Adrenal Gland,2.2,200
+CD274,PD-L1,Cells_-_EBV-transformed_lymphocytes,Cells - EBV-transformed lymphocytes,15.2,200
+CTLA4,CTLA-4,Spleen,Spleen,22.5,200
+CTLA4,CTLA-4,Whole_Blood,Whole Blood,8.2,200
+CTLA4,CTLA-4,Lung,Lung,2.5,200
+CTLA4,CTLA-4,Thyroid,Thyroid,0.8,200
+CTLA4,CTLA-4,Small_Intestine_-_Terminal_Ileum,Small Intestine - Terminal Ileum,12.8,200
+CTLA4,CTLA-4,Colon_-_Transverse,Colon - Transverse,6.5,200
+CTLA4,CTLA-4,Colon_-_Sigmoid,Colon - Sigmoid,5.8,200
+CTLA4,CTLA-4,Liver,Liver,0.5,200
+CTLA4,CTLA-4,Brain_-_Cortex,Brain - Cortex,0.1,200
+CTLA4,CTLA-4,Brain_-_Cerebellum,Brain - Cerebellum,0.05,200
+CTLA4,CTLA-4,Brain_-_Hippocampus,Brain - Hippocampus,0.1,200
+CTLA4,CTLA-4,Heart_-_Left_Ventricle,Heart - Left Ventricle,0.1,200
+CTLA4,CTLA-4,Kidney_-_Cortex,Kidney - Cortex,0.8,200
+CTLA4,CTLA-4,Skin_-_Sun_Exposed_(Lower_leg),Skin - Sun Exposed (Lower leg),1.2,200
+CTLA4,CTLA-4,Adipose_-_Subcutaneous,Adipose - Subcutaneous,0.3,200
+CTLA4,CTLA-4,Muscle_-_Skeletal,Muscle - Skeletal,0.05,200
+CTLA4,CTLA-4,Pancreas,Pancreas,0.3,200
+CTLA4,CTLA-4,Stomach,Stomach,2.2,200
+CTLA4,CTLA-4,Esophagus_-_Mucosa,Esophagus - Mucosa,1.5,200
+CTLA4,CTLA-4,Breast_-_Mammary_Tissue,Breast - Mammary Tissue,0.5,200
+CTLA4,CTLA-4,Ovary,Ovary,0.8,200
+CTLA4,CTLA-4,Testis,Testis,0.3,200
+CTLA4,CTLA-4,Prostate,Prostate,0.4,200
+CTLA4,CTLA-4,Uterus,Uterus,0.8,200
+CTLA4,CTLA-4,Vagina,Vagina,1.2,200
+CTLA4,CTLA-4,Nerve_-_Tibial,Nerve - Tibial,0.05,200
+CTLA4,CTLA-4,Adrenal_Gland,Adrenal Gland,0.2,200
+CTLA4,CTLA-4,Cells_-_EBV-transformed_lymphocytes,Cells - EBV-transformed lymphocytes,35.8,200
+LAG3,LAG-3,Spleen,Spleen,12.5,200
+LAG3,LAG-3,Whole_Blood,Whole Blood,3.8,200
+LAG3,LAG-3,Lung,Lung,2.2,200
+LAG3,LAG-3,Thyroid,Thyroid,1.2,200
+LAG3,LAG-3,Small_Intestine_-_Terminal_Ileum,Small Intestine - Terminal Ileum,5.8,200
+LAG3,LAG-3,Colon_-_Transverse,Colon - Transverse,3.2,200
+LAG3,LAG-3,Colon_-_Sigmoid,Colon - Sigmoid,2.8,200
+LAG3,LAG-3,Liver,Liver,1.5,200
+LAG3,LAG-3,Brain_-_Cortex,Brain - Cortex,2.8,200
+LAG3,LAG-3,Brain_-_Cerebellum,Brain - Cerebellum,1.5,200
+LAG3,LAG-3,Brain_-_Hippocampus,Brain - Hippocampus,3.2,200
+LAG3,LAG-3,Heart_-_Left_Ventricle,Heart - Left Ventricle,0.5,200
+LAG3,LAG-3,Kidney_-_Cortex,Kidney - Cortex,1.2,200
+LAG3,LAG-3,Skin_-_Sun_Exposed_(Lower_leg),Skin - Sun Exposed (Lower leg),1.8,200
+LAG3,LAG-3,Adipose_-_Subcutaneous,Adipose - Subcutaneous,0.8,200
+LAG3,LAG-3,Muscle_-_Skeletal,Muscle - Skeletal,0.2,200
+LAG3,LAG-3,Pancreas,Pancreas,0.5,200
+LAG3,LAG-3,Stomach,Stomach,2.5,200
+LAG3,LAG-3,Esophagus_-_Mucosa,Esophagus - Mucosa,1.2,200
+LAG3,LAG-3,Breast_-_Mammary_Tissue,Breast - Mammary Tissue,0.8,200
+LAG3,LAG-3,Ovary,Ovary,1.5,200
+LAG3,LAG-3,Testis,Testis,0.8,200
+LAG3,LAG-3,Prostate,Prostate,0.6,200
+LAG3,LAG-3,Uterus,Uterus,1.0,200
+LAG3,LAG-3,Vagina,Vagina,1.2,200
+LAG3,LAG-3,Nerve_-_Tibial,Nerve - Tibial,0.3,200
+LAG3,LAG-3,Adrenal_Gland,Adrenal Gland,0.5,200
+LAG3,LAG-3,Cells_-_EBV-transformed_lymphocytes,Cells - EBV-transformed lymphocytes,18.2,200
+HAVCR2,TIM-3,Spleen,Spleen,25.8,200
+HAVCR2,TIM-3,Whole_Blood,Whole Blood,15.2,200
+HAVCR2,TIM-3,Lung,Lung,18.5,200
+HAVCR2,TIM-3,Thyroid,Thyroid,3.2,200
+HAVCR2,TIM-3,Small_Intestine_-_Terminal_Ileum,Small Intestine - Terminal Ileum,12.5,200
+HAVCR2,TIM-3,Colon_-_Transverse,Colon - Transverse,8.5,200
+HAVCR2,TIM-3,Colon_-_Sigmoid,Colon - Sigmoid,7.8,200
+HAVCR2,TIM-3,Liver,Liver,5.2,200
+HAVCR2,TIM-3,Brain_-_Cortex,Brain - Cortex,0.8,200
+HAVCR2,TIM-3,Brain_-_Cerebellum,Brain - Cerebellum,0.5,200
+HAVCR2,TIM-3,Brain_-_Hippocampus,Brain - Hippocampus,0.8,200
+HAVCR2,TIM-3,Heart_-_Left_Ventricle,Heart - Left Ventricle,1.2,200
+HAVCR2,TIM-3,Kidney_-_Cortex,Kidney - Cortex,3.8,200
+HAVCR2,TIM-3,Skin_-_Sun_Exposed_(Lower_leg),Skin - Sun Exposed (Lower leg),2.5,200
+HAVCR2,TIM-3,Adipose_-_Subcutaneous,Adipose - Subcutaneous,4.5,200
+HAVCR2,TIM-3,Muscle_-_Skeletal,Muscle - Skeletal,0.5,200
+HAVCR2,TIM-3,Pancreas,Pancreas,1.8,200
+HAVCR2,TIM-3,Stomach,Stomach,5.8,200
+HAVCR2,TIM-3,Esophagus_-_Mucosa,Esophagus - Mucosa,3.2,200
+HAVCR2,TIM-3,Breast_-_Mammary_Tissue,Breast - Mammary Tissue,2.8,200
+HAVCR2,TIM-3,Ovary,Ovary,3.2,200
+HAVCR2,TIM-3,Testis,Testis,1.5,200
+HAVCR2,TIM-3,Prostate,Prostate,2.2,200
+HAVCR2,TIM-3,Uterus,Uterus,3.5,200
+HAVCR2,TIM-3,Vagina,Vagina,2.8,200
+HAVCR2,TIM-3,Nerve_-_Tibial,Nerve - Tibial,0.5,200
+HAVCR2,TIM-3,Adrenal_Gland,Adrenal Gland,2.5,200
+HAVCR2,TIM-3,Cells_-_EBV-transformed_lymphocytes,Cells - EBV-transformed lymphocytes,22.5,200
+TIGIT,TIGIT,Spleen,Spleen,15.2,200
+TIGIT,TIGIT,Whole_Blood,Whole Blood,5.8,200
+TIGIT,TIGIT,Lung,Lung,2.8,200
+TIGIT,TIGIT,Thyroid,Thyroid,0.6,200
+TIGIT,TIGIT,Small_Intestine_-_Terminal_Ileum,Small Intestine - Terminal Ileum,8.2,200
+TIGIT,TIGIT,Colon_-_Transverse,Colon - Transverse,4.5,200
+TIGIT,TIGIT,Colon_-_Sigmoid,Colon - Sigmoid,3.8,200
+TIGIT,TIGIT,Liver,Liver,1.2,200
+TIGIT,TIGIT,Brain_-_Cortex,Brain - Cortex,0.2,200
+TIGIT,TIGIT,Brain_-_Cerebellum,Brain - Cerebellum,0.1,200
+TIGIT,TIGIT,Brain_-_Hippocampus,Brain - Hippocampus,0.2,200
+TIGIT,TIGIT,Heart_-_Left_Ventricle,Heart - Left Ventricle,0.1,200
+TIGIT,TIGIT,Kidney_-_Cortex,Kidney - Cortex,0.8,200
+TIGIT,TIGIT,Skin_-_Sun_Exposed_(Lower_leg),Skin - Sun Exposed (Lower leg),1.5,200
+TIGIT,TIGIT,Adipose_-_Subcutaneous,Adipose - Subcutaneous,0.5,200
+TIGIT,TIGIT,Muscle_-_Skeletal,Muscle - Skeletal,0.05,200
+TIGIT,TIGIT,Pancreas,Pancreas,0.3,200
+TIGIT,TIGIT,Stomach,Stomach,2.5,200
+TIGIT,TIGIT,Esophagus_-_Mucosa,Esophagus - Mucosa,1.2,200
+TIGIT,TIGIT,Breast_-_Mammary_Tissue,Breast - Mammary Tissue,0.5,200
+TIGIT,TIGIT,Ovary,Ovary,1.2,200
+TIGIT,TIGIT,Testis,Testis,0.5,200
+TIGIT,TIGIT,Prostate,Prostate,0.4,200
+TIGIT,TIGIT,Uterus,Uterus,0.8,200
+TIGIT,TIGIT,Vagina,Vagina,1.2,200
+TIGIT,TIGIT,Nerve_-_Tibial,Nerve - Tibial,0.1,200
+TIGIT,TIGIT,Adrenal_Gland,Adrenal Gland,0.3,200
+TIGIT,TIGIT,Cells_-_EBV-transformed_lymphocytes,Cells - EBV-transformed lymphocytes,28.5,200

@@ -1,0 +1,16 @@
+{
+  "servers": {
+    "tooluniverse": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "tooluniverse",
+        "tooluniverse-smcp-stdio",
+        "--compact-mode"
+      ],
+      "env": {
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}

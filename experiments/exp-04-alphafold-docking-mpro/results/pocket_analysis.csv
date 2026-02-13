@@ -1,0 +1,2 @@
+total_volume_A3,active_site_residues,polar_fraction,hydrophobic_fraction,charged_fraction,mean_plddt_active_site,catalytic_dyad,oxyanion_hole,n_subpockets
+406.9,27,0.5,0.458,0.167,90.5,His41-Cys145,Gly143-Ser144-Cys145,4
